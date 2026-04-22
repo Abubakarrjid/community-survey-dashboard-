@@ -1,0 +1,651 @@
+response_id,survey_date,age_bucket,gender,years_in_community,neighborhood,attended_events,volunteered,follows_social_media,reads_newsletter,overall_satisfaction,communication_quality,event_quality,leadership_trust,likelihood_recommend,nps_category,preferred_channel,top_priorities,comment_length_words
+R-0001,2025-04-24,45-54,Male,1-3 years,East District,No,No,Yes,Yes,3,4,5,3,5,Promoter,Social Media,Education,35
+R-0002,2025-04-26,65+,Female,8-15 years,North District,Yes,No,No,No,3,4,3,4,3,Passive,Social Media,Youth Programs; Senior Services,22
+R-0003,2025-05-04,55-64,Male,1-3 years,West District,Yes,No,Yes,No,3,4,3,3,4,Promoter,Newsletter,Education; Public Safety; Senior Services,14
+R-0004,2025-05-07,25-34,Female,4-7 years,West District,No,No,Yes,No,4,3,2,3,2,Detractor,Community Meetings,Parks & Recreation; Youth Programs,47
+R-0005,2025-04-28,25-34,Female,8-15 years,North District,No,Yes,Yes,Yes,3,5,3,4,3,Passive,Community Meetings,Environmental Issues; Affordable Housing,26
+R-0006,2025-05-27,55-64,Male,1-3 years,South District,No,Yes,Yes,No,3,4,4,3,3,Passive,Email,Youth Programs; Affordable Housing; Senior Services,32
+R-0007,2025-04-20,18-24,Female,<1 year,Central,No,No,No,No,3,3,5,5,5,Promoter,Website,Youth Programs; Public Transportation,43
+R-0008,2025-05-10,55-64,Female,8-15 years,Central,No,No,Yes,Yes,2,4,3,5,4,Promoter,Newsletter,Education; Parks & Recreation,8
+R-0009,2025-05-11,55-64,Female,8-15 years,Central,Yes,No,Yes,No,5,4,3,2,4,Promoter,Community Meetings,Education,14
+R-0010,2025-04-21,35-44,Female,8-15 years,East District,Yes,Yes,No,No,2,3,4,2,5,Promoter,Newsletter,Education; Public Safety; Affordable Housing,67
+R-0011,2025-04-08,25-34,Female,1-3 years,South District,No,Yes,Yes,No,3,3,4,2,5,Promoter,Website,Public Transportation; Affordable Housing; Healthcare Access,26
+R-0012,2025-03-23,25-34,Female,8-15 years,East District,Yes,No,Yes,Yes,4,3,3,2,4,Promoter,Email,Healthcare Access,13
+R-0013,2025-03-10,25-34,Female,<1 year,North District,No,Yes,No,Yes,2,3,4,4,3,Passive,Email,Local Business Support; Education; Environmental Issues,25
+R-0014,2025-04-16,35-44,Female,8-15 years,East District,Yes,No,No,No,4,4,2,2,2,Detractor,Website,Environmental Issues,20
+R-0015,2025-04-28,35-44,Female,4-7 years,South District,Yes,Yes,Yes,Yes,5,4,3,2,3,Passive,Newsletter,Environmental Issues; Parks & Recreation,10
+R-0016,2025-05-25,35-44,Female,8-15 years,North District,No,No,Yes,No,3,5,5,3,3,Passive,Text Message,Healthcare Access; Affordable Housing,22
+R-0017,2025-05-17,65+,Male,4-7 years,South District,Yes,No,Yes,No,4,4,5,4,3,Passive,Social Media,Affordable Housing; Public Safety; Healthcare Access,28
+R-0018,2025-05-28,55-64,Male,1-3 years,North District,Yes,No,Yes,Yes,3,4,4,3,3,Passive,Website,Youth Programs,28
+R-0019,2025-04-04,45-54,Female,8-15 years,East District,No,No,Yes,No,4,4,4,3,2,Detractor,Social Media,Youth Programs; Healthcare Access; Public Safety,37
+R-0020,2025-03-12,65+,Male,4-7 years,West District,Yes,No,Yes,No,4,5,4,4,5,Promoter,Text Message,Youth Programs; Public Safety,2
+R-0021,2025-04-26,25-34,Female,8-15 years,West District,No,No,No,No,4,3,5,4,2,Detractor,Website,Youth Programs,6
+R-0022,2025-04-30,25-34,Female,4-7 years,Central,Yes,No,Yes,No,5,4,4,4,3,Passive,Social Media,Public Safety,41
+R-0023,2025-05-06,45-54,Female,<1 year,Central,Yes,No,No,No,4,4,3,4,4,Promoter,Social Media,Education; Youth Programs,22
+R-0024,2025-03-03,18-24,Male,4-7 years,West District,Yes,Yes,Yes,No,5,3,4,2,2,Detractor,Social Media,Affordable Housing,47
+R-0025,2025-04-15,18-24,Female,8-15 years,Central,Yes,No,Yes,Yes,4,3,5,3,4,Promoter,Email,Senior Services; Parks & Recreation,33
+R-0026,2025-03-10,35-44,Male,15+ years,East District,Yes,Yes,Yes,Yes,3,3,3,2,4,Promoter,Email,Youth Programs; Affordable Housing,7
+R-0027,2025-05-25,35-44,Female,15+ years,West District,No,Yes,Yes,No,4,3,3,4,3,Passive,Website,Youth Programs; Education,37
+R-0028,2025-04-03,65+,Male,<1 year,South District,Yes,No,Yes,Yes,4,2,4,4,2,Detractor,Newsletter,Youth Programs; Public Safety,13
+R-0029,2025-04-10,45-54,Male,8-15 years,East District,Yes,Yes,Yes,No,2,4,4,2,3,Passive,Email,Public Safety; Environmental Issues; Senior Services,33
+R-0030,2025-03-09,35-44,Male,1-3 years,Central,Yes,No,Yes,No,5,3,5,5,2,Detractor,Community Meetings,Healthcare Access,48
+R-0031,2025-03-11,35-44,Female,8-15 years,East District,No,No,Yes,No,4,3,4,2,5,Promoter,Email,Healthcare Access; Youth Programs,61
+R-0032,2025-04-28,25-34,Male,4-7 years,East District,No,No,Yes,No,4,4,3,4,4,Promoter,Text Message,Senior Services,28
+R-0033,2025-03-23,18-24,Female,1-3 years,West District,Yes,No,Yes,No,3,4,3,3,3,Passive,Social Media,Public Transportation; Healthcare Access,39
+R-0034,2025-04-14,25-34,Male,4-7 years,South District,No,No,Yes,No,4,3,3,2,3,Passive,Email,Environmental Issues; Youth Programs; Parks & Recreation,33
+R-0035,2025-03-09,45-54,Female,4-7 years,Central,No,No,No,No,4,3,3,2,4,Promoter,Newsletter,Affordable Housing,41
+R-0036,2025-04-04,25-34,Female,8-15 years,North District,Yes,Yes,No,No,3,2,3,3,5,Promoter,Website,Affordable Housing; Healthcare Access; Parks & Recreation,0
+R-0037,2025-05-23,35-44,Male,8-15 years,South District,Yes,No,Yes,Yes,4,1,3,3,2,Detractor,Newsletter,Public Safety; Healthcare Access; Youth Programs,23
+R-0038,2025-05-16,18-24,Female,8-15 years,North District,No,Yes,No,Yes,2,1,5,2,3,Passive,Website,Affordable Housing; Youth Programs; Public Safety,33
+R-0039,2025-05-03,55-64,Female,4-7 years,South District,Yes,No,Yes,No,5,5,3,4,2,Detractor,Email,Education,36
+R-0040,2025-04-02,25-34,Non-binary,8-15 years,Central,No,No,Yes,Yes,3,1,4,2,4,Promoter,Social Media,Public Safety; Environmental Issues; Education,17
+R-0041,2025-04-19,25-34,Female,1-3 years,North District,Yes,Yes,Yes,No,2,4,3,3,4,Promoter,Newsletter,Environmental Issues,41
+R-0042,2025-03-23,65+,Female,8-15 years,South District,Yes,No,No,Yes,3,5,5,3,5,Promoter,Social Media,Public Safety; Senior Services,46
+R-0043,2025-03-15,35-44,Female,4-7 years,East District,Yes,No,Yes,No,3,3,4,1,3,Passive,Email,Public Transportation; Public Safety; Affordable Housing,30
+R-0044,2025-03-26,55-64,Female,4-7 years,West District,Yes,No,Yes,Yes,4,5,3,3,3,Passive,Social Media,Education,25
+R-0045,2025-05-02,45-54,Female,<1 year,West District,Yes,Yes,No,No,3,5,4,2,3,Passive,Social Media,Environmental Issues; Parks & Recreation; Youth Programs,23
+R-0046,2025-03-03,55-64,Male,4-7 years,South District,Yes,No,No,No,4,4,4,1,4,Promoter,Newsletter,Education,31
+R-0047,2025-04-20,18-24,Male,1-3 years,South District,Yes,Yes,No,No,3,5,3,2,2,Detractor,Newsletter,Public Safety; Affordable Housing,47
+R-0048,2025-05-05,35-44,Male,4-7 years,Central,Yes,No,Yes,Yes,5,4,5,3,4,Promoter,Newsletter,Education; Public Safety,52
+R-0049,2025-03-02,35-44,Male,<1 year,North District,Yes,No,Yes,No,4,3,4,4,4,Promoter,Newsletter,Senior Services; Healthcare Access,21
+R-0050,2025-04-28,55-64,Female,8-15 years,North District,Yes,Yes,Yes,No,5,4,5,3,3,Passive,Newsletter,Affordable Housing; Education; Healthcare Access,14
+R-0051,2025-03-06,35-44,Male,15+ years,South District,Yes,No,Yes,Yes,3,3,5,5,3,Passive,Website,Affordable Housing; Healthcare Access; Public Transportation,16
+R-0052,2025-04-07,45-54,Male,4-7 years,East District,No,No,Yes,No,4,2,4,5,5,Promoter,Email,Public Safety; Healthcare Access; Affordable Housing,44
+R-0053,2025-03-01,18-24,Male,<1 year,Central,Yes,Yes,No,No,3,2,4,4,5,Promoter,Email,Affordable Housing,32
+R-0054,2025-05-13,35-44,Male,8-15 years,West District,No,No,Yes,No,4,5,3,5,3,Passive,Website,Local Business Support,33
+R-0055,2025-05-01,25-34,Male,1-3 years,East District,Yes,No,Yes,Yes,4,3,4,3,4,Promoter,Text Message,Affordable Housing; Environmental Issues; Education,36
+R-0056,2025-03-30,25-34,Female,15+ years,East District,No,No,Yes,No,2,3,4,2,5,Promoter,Newsletter,Affordable Housing; Local Business Support,34
+R-0057,2025-05-06,55-64,Male,1-3 years,West District,Yes,Yes,Yes,No,3,3,4,4,3,Passive,Newsletter,Environmental Issues; Youth Programs; Public Safety,27
+R-0058,2025-03-20,35-44,Female,4-7 years,West District,Yes,No,Yes,Yes,3,3,4,4,3,Passive,Community Meetings,Affordable Housing,13
+R-0059,2025-04-10,65+,Female,4-7 years,South District,Yes,No,No,No,2,3,3,3,2,Detractor,Social Media,Senior Services; Parks & Recreation,19
+R-0060,2025-03-03,45-54,Male,<1 year,North District,No,No,Yes,No,3,3,3,3,3,Passive,Community Meetings,Public Safety; Healthcare Access,30
+R-0061,2025-05-29,45-54,Male,1-3 years,North District,Yes,No,No,No,3,2,4,1,3,Passive,Email,Public Safety; Local Business Support,35
+R-0062,2025-03-16,45-54,Female,1-3 years,West District,Yes,Yes,No,Yes,2,2,5,4,3,Passive,Email,Affordable Housing,23
+R-0063,2025-04-10,45-54,Male,8-15 years,West District,Yes,No,Yes,No,4,3,4,3,3,Passive,Social Media,Environmental Issues,22
+R-0064,2025-04-10,25-34,Male,15+ years,West District,No,Yes,No,No,4,4,4,2,2,Detractor,Text Message,Parks & Recreation,50
+R-0065,2025-03-14,35-44,Female,4-7 years,North District,Yes,No,No,Yes,2,5,5,3,2,Detractor,Email,Youth Programs; Local Business Support; Affordable Housing,21
+R-0066,2025-03-30,25-34,Female,8-15 years,Central,Yes,No,No,No,3,4,3,4,2,Detractor,Email,Education; Parks & Recreation; Public Safety,32
+R-0067,2025-05-02,35-44,Female,1-3 years,South District,No,Yes,Yes,Yes,4,5,3,3,4,Promoter,Email,Parks & Recreation,24
+R-0068,2025-04-09,18-24,Male,4-7 years,Central,No,Yes,Yes,No,3,4,3,4,3,Passive,Newsletter,Affordable Housing; Education,15
+R-0069,2025-03-10,65+,Male,4-7 years,East District,No,No,Yes,No,3,3,5,4,3,Passive,Text Message,Public Transportation,5
+R-0070,2025-03-05,25-34,Male,1-3 years,East District,Yes,Yes,No,No,4,2,4,1,4,Promoter,Email,Public Safety; Public Transportation; Environmental Issues,20
+R-0071,2025-03-07,45-54,Female,15+ years,Central,Yes,No,No,No,4,3,3,3,4,Promoter,Website,Affordable Housing; Education; Youth Programs,16
+R-0072,2025-03-03,25-34,Male,8-15 years,West District,Yes,No,Yes,Yes,4,1,2,4,3,Passive,Social Media,Public Safety,42
+R-0073,2025-05-10,55-64,Male,1-3 years,West District,Yes,Yes,Yes,Yes,3,3,4,4,3,Passive,Newsletter,Parks & Recreation; Affordable Housing; Public Safety,11
+R-0074,2025-04-30,45-54,Female,1-3 years,North District,No,Yes,Yes,No,5,5,5,5,4,Promoter,Newsletter,Local Business Support; Education,22
+R-0075,2025-04-04,18-24,Female,15+ years,West District,Yes,No,No,Yes,5,4,3,1,4,Promoter,Social Media,Healthcare Access; Public Safety; Youth Programs,39
+R-0076,2025-04-07,55-64,Female,15+ years,South District,Yes,Yes,Yes,Yes,3,4,3,3,3,Passive,Text Message,Youth Programs; Public Safety; Education,27
+R-0077,2025-04-01,65+,Male,8-15 years,North District,No,No,No,Yes,4,3,4,4,4,Promoter,Text Message,Senior Services; Healthcare Access,36
+R-0078,2025-05-10,65+,Male,15+ years,North District,No,Yes,No,No,5,2,3,4,3,Passive,Social Media,Youth Programs,41
+R-0079,2025-04-22,45-54,Female,15+ years,East District,No,No,Yes,Yes,3,3,4,5,5,Promoter,Social Media,Youth Programs; Public Transportation,3
+R-0080,2025-05-16,25-34,Female,8-15 years,South District,Yes,No,Yes,No,4,3,4,2,3,Passive,Website,Youth Programs; Affordable Housing; Environmental Issues,22
+R-0081,2025-03-23,25-34,Female,8-15 years,West District,Yes,No,Yes,No,4,5,3,3,4,Promoter,Newsletter,Public Safety,14
+R-0082,2025-04-02,65+,Female,1-3 years,North District,Yes,No,No,No,3,5,3,2,4,Promoter,Social Media,Youth Programs; Affordable Housing,49
+R-0083,2025-03-21,35-44,Male,4-7 years,North District,No,Yes,Yes,No,3,3,4,4,2,Detractor,Email,Environmental Issues,27
+R-0084,2025-04-11,25-34,Female,8-15 years,Central,No,No,Yes,No,2,3,4,2,5,Promoter,Social Media,Local Business Support; Environmental Issues; Youth Programs,36
+R-0085,2025-04-24,65+,Female,15+ years,South District,No,No,Yes,Yes,3,3,4,4,4,Promoter,Social Media,Senior Services; Education; Youth Programs,55
+R-0086,2025-05-08,45-54,Female,1-3 years,East District,No,No,Yes,Yes,2,3,4,4,2,Detractor,Text Message,Public Safety; Affordable Housing,23
+R-0087,2025-04-30,45-54,Male,4-7 years,North District,Yes,No,Yes,No,5,2,4,4,5,Promoter,Newsletter,Environmental Issues; Parks & Recreation,30
+R-0088,2025-03-13,35-44,Male,<1 year,North District,No,Yes,Yes,No,5,3,3,1,2,Detractor,Social Media,Local Business Support; Affordable Housing,35
+R-0089,2025-03-03,35-44,Female,8-15 years,East District,Yes,Yes,Yes,No,5,4,3,2,3,Passive,Website,Youth Programs; Affordable Housing; Environmental Issues,25
+R-0090,2025-05-12,25-34,Female,4-7 years,West District,Yes,No,Yes,No,4,4,4,4,3,Passive,Community Meetings,Public Transportation; Affordable Housing,48
+R-0091,2025-03-22,18-24,Female,8-15 years,North District,Yes,No,No,Yes,5,2,5,2,4,Promoter,Text Message,Affordable Housing; Public Transportation,41
+R-0092,2025-04-03,55-64,Prefer not to say,1-3 years,Central,Yes,Yes,No,Yes,5,3,5,3,4,Promoter,Email,Environmental Issues; Affordable Housing,44
+R-0093,2025-04-22,35-44,Male,8-15 years,Central,Yes,Yes,Yes,No,5,2,3,3,3,Passive,Email,Public Safety,29
+R-0094,2025-03-23,35-44,Female,8-15 years,East District,Yes,No,Yes,No,4,4,5,4,5,Promoter,Text Message,Public Safety; Local Business Support,23
+R-0095,2025-03-04,25-34,Male,4-7 years,South District,Yes,No,No,Yes,3,2,4,3,4,Promoter,Newsletter,Education; Public Transportation,23
+R-0096,2025-04-12,55-64,Female,1-3 years,South District,No,No,Yes,Yes,4,3,4,3,5,Promoter,Email,Senior Services; Education,23
+R-0097,2025-03-15,18-24,Male,4-7 years,North District,Yes,No,Yes,Yes,3,3,4,3,5,Promoter,Email,Public Transportation; Youth Programs,3
+R-0098,2025-04-28,35-44,Female,8-15 years,South District,Yes,No,Yes,Yes,3,3,5,3,4,Promoter,Email,Education,34
+R-0099,2025-05-13,18-24,Male,1-3 years,Central,No,No,Yes,Yes,3,2,5,3,1,Detractor,Social Media,Environmental Issues; Affordable Housing,41
+R-0100,2025-05-15,18-24,Female,<1 year,North District,No,No,Yes,Yes,4,2,3,4,3,Passive,Text Message,Youth Programs,28
+R-0101,2025-03-17,65+,Female,4-7 years,West District,No,No,No,Yes,5,5,4,3,2,Detractor,Email,Affordable Housing,21
+R-0102,2025-05-14,45-54,Male,1-3 years,West District,No,No,Yes,Yes,2,4,4,4,4,Promoter,Email,Parks & Recreation; Environmental Issues,29
+R-0103,2025-04-30,35-44,Female,8-15 years,North District,No,Yes,Yes,Yes,5,4,4,1,4,Promoter,Text Message,Environmental Issues,32
+R-0104,2025-03-04,35-44,Female,15+ years,North District,Yes,No,Yes,Yes,5,5,5,4,2,Detractor,Email,Senior Services,34
+R-0105,2025-03-15,55-64,Female,15+ years,West District,No,Yes,Yes,Yes,3,3,4,3,2,Detractor,Email,Parks & Recreation,56
+R-0106,2025-03-15,25-34,Female,15+ years,West District,Yes,No,No,Yes,3,4,3,4,3,Passive,Newsletter,Parks & Recreation,16
+R-0107,2025-05-19,45-54,Female,8-15 years,South District,Yes,Yes,Yes,No,4,3,4,3,3,Passive,Text Message,Healthcare Access; Youth Programs; Local Business Support,34
+R-0108,2025-03-31,45-54,Female,1-3 years,Central,No,No,Yes,No,4,5,4,4,1,Detractor,Website,Local Business Support; Affordable Housing; Parks & Recreation,39
+R-0109,2025-04-23,25-34,Female,15+ years,North District,Yes,No,No,Yes,3,4,3,5,5,Promoter,Email,Senior Services,30
+R-0110,2025-03-06,35-44,Female,8-15 years,East District,Yes,No,Yes,Yes,3,4,5,2,4,Promoter,Social Media,Local Business Support,25
+R-0111,2025-05-15,55-64,Female,8-15 years,North District,Yes,No,No,Yes,4,3,4,3,3,Passive,Community Meetings,Public Safety; Education; Affordable Housing,13
+R-0112,2025-04-10,65+,Male,8-15 years,West District,Yes,No,Yes,No,2,4,4,3,4,Promoter,Social Media,Local Business Support; Public Safety,20
+R-0113,2025-05-23,25-34,Female,15+ years,North District,No,No,Yes,Yes,4,4,4,3,2,Detractor,Newsletter,Healthcare Access; Parks & Recreation; Education,39
+R-0114,2025-04-10,65+,Female,1-3 years,North District,No,No,No,No,5,1,5,1,3,Passive,Email,Public Transportation; Local Business Support; Parks & Recreation,51
+R-0115,2025-05-02,18-24,Female,8-15 years,West District,Yes,No,Yes,No,4,3,4,3,5,Promoter,Community Meetings,Public Safety; Parks & Recreation,19
+R-0116,2025-04-17,55-64,Male,4-7 years,East District,Yes,Yes,No,No,4,3,3,3,5,Promoter,Email,Public Safety; Senior Services; Youth Programs,36
+R-0117,2025-05-11,55-64,Female,1-3 years,West District,No,Yes,Yes,No,4,3,5,2,4,Promoter,Email,Local Business Support,37
+R-0118,2025-04-01,18-24,Female,1-3 years,West District,No,No,Yes,Yes,4,1,3,3,3,Passive,Newsletter,Education; Public Transportation,44
+R-0119,2025-03-18,35-44,Male,1-3 years,West District,Yes,No,No,Yes,4,4,3,1,3,Passive,Community Meetings,Public Safety; Affordable Housing,32
+R-0120,2025-03-22,55-64,Female,4-7 years,North District,No,No,Yes,Yes,3,2,3,5,5,Promoter,Community Meetings,Parks & Recreation,35
+R-0121,2025-05-06,18-24,Male,4-7 years,West District,No,No,Yes,No,3,3,5,4,4,Promoter,Social Media,Healthcare Access; Public Safety,42
+R-0122,2025-04-22,45-54,Male,4-7 years,North District,No,No,Yes,No,4,3,4,5,3,Passive,Newsletter,Healthcare Access; Parks & Recreation,11
+R-0123,2025-04-27,55-64,Female,15+ years,South District,No,No,No,Yes,5,2,4,2,1,Detractor,Website,Local Business Support; Education; Public Safety,29
+R-0124,2025-03-06,35-44,Male,8-15 years,East District,No,No,Yes,Yes,5,3,4,2,3,Passive,Social Media,Education; Local Business Support; Environmental Issues,2
+R-0125,2025-05-23,45-54,Female,8-15 years,North District,Yes,No,Yes,Yes,4,1,4,3,1,Detractor,Email,Environmental Issues; Youth Programs; Affordable Housing,0
+R-0126,2025-03-04,25-34,Female,15+ years,North District,No,No,No,Yes,3,2,3,1,5,Promoter,Email,Healthcare Access,16
+R-0127,2025-03-02,25-34,Female,1-3 years,West District,No,No,Yes,Yes,3,3,3,3,4,Promoter,Newsletter,Youth Programs; Environmental Issues,5
+R-0128,2025-05-07,35-44,Male,4-7 years,West District,Yes,No,No,Yes,3,3,4,2,3,Passive,Social Media,Local Business Support; Healthcare Access; Environmental Issues,36
+R-0129,2025-05-08,25-34,Male,<1 year,South District,Yes,No,No,No,5,3,4,3,3,Passive,Newsletter,Public Transportation; Affordable Housing,44
+R-0130,2025-03-18,25-34,Female,4-7 years,South District,No,No,Yes,Yes,4,3,5,3,5,Promoter,Email,Environmental Issues; Education; Public Transportation,24
+R-0131,2025-05-09,65+,Male,15+ years,North District,Yes,No,No,No,4,5,3,3,5,Promoter,Community Meetings,Public Safety; Public Transportation,26
+R-0132,2025-03-15,45-54,Female,<1 year,East District,No,No,Yes,Yes,3,4,3,5,2,Detractor,Social Media,Public Safety; Education; Public Transportation,25
+R-0133,2025-05-19,25-34,Female,8-15 years,East District,No,No,Yes,Yes,4,2,3,4,3,Passive,Community Meetings,Environmental Issues; Senior Services,25
+R-0134,2025-03-23,25-34,Non-binary,15+ years,Central,No,No,Yes,Yes,4,3,5,2,2,Detractor,Social Media,Healthcare Access; Environmental Issues,31
+R-0135,2025-03-04,65+,Male,4-7 years,North District,Yes,No,Yes,Yes,4,3,3,4,2,Detractor,Community Meetings,Environmental Issues; Affordable Housing; Local Business Support,34
+R-0136,2025-04-21,35-44,Female,8-15 years,Central,Yes,No,Yes,No,4,3,4,2,4,Promoter,Newsletter,Senior Services,22
+R-0137,2025-03-28,65+,Male,4-7 years,Central,No,No,No,Yes,5,3,5,3,5,Promoter,Newsletter,Youth Programs,17
+R-0138,2025-03-22,35-44,Female,4-7 years,South District,Yes,No,Yes,Yes,3,2,4,2,5,Promoter,Social Media,Public Safety,21
+R-0139,2025-03-21,35-44,Female,4-7 years,West District,No,Yes,Yes,No,5,5,4,2,4,Promoter,Email,Senior Services,41
+R-0140,2025-04-29,65+,Female,1-3 years,Central,Yes,Yes,No,No,5,3,2,4,3,Passive,Text Message,Affordable Housing,22
+R-0141,2025-04-10,55-64,Male,1-3 years,West District,Yes,No,Yes,Yes,4,3,3,2,4,Promoter,Email,Public Safety; Parks & Recreation,51
+R-0142,2025-04-27,45-54,Female,1-3 years,South District,Yes,No,Yes,Yes,4,3,2,2,5,Promoter,Social Media,Healthcare Access,25
+R-0143,2025-04-28,35-44,Male,15+ years,West District,Yes,No,Yes,No,3,3,4,2,2,Detractor,Newsletter,Affordable Housing,49
+R-0144,2025-04-06,55-64,Male,1-3 years,Central,Yes,No,Yes,Yes,3,5,4,3,1,Detractor,Website,Public Transportation; Education; Local Business Support,10
+R-0145,2025-05-12,35-44,Female,1-3 years,North District,Yes,No,No,Yes,3,4,3,5,5,Promoter,Newsletter,Environmental Issues; Senior Services; Affordable Housing,18
+R-0146,2025-05-23,65+,Male,15+ years,East District,No,No,Yes,Yes,3,4,5,2,4,Promoter,Email,Environmental Issues,36
+R-0147,2025-04-19,18-24,Female,1-3 years,North District,No,Yes,Yes,No,4,1,4,2,5,Promoter,Website,Healthcare Access,36
+R-0148,2025-05-08,35-44,Male,15+ years,Central,Yes,Yes,Yes,Yes,4,4,3,4,4,Promoter,Email,Local Business Support,26
+R-0149,2025-04-13,35-44,Male,15+ years,West District,Yes,No,Yes,No,4,4,3,1,5,Promoter,Email,Affordable Housing; Parks & Recreation; Public Transportation,59
+R-0150,2025-03-13,65+,Male,8-15 years,North District,Yes,No,Yes,Yes,4,5,2,3,3,Passive,Newsletter,Senior Services; Public Safety; Local Business Support,30
+R-0151,2025-05-08,25-34,Prefer not to say,4-7 years,West District,No,No,Yes,Yes,1,3,4,4,4,Promoter,Website,Youth Programs; Local Business Support; Education,33
+R-0152,2025-03-21,55-64,Female,1-3 years,West District,Yes,Yes,Yes,Yes,4,2,5,3,5,Promoter,Community Meetings,Public Safety; Education,20
+R-0153,2025-03-15,45-54,Male,<1 year,North District,No,No,Yes,No,2,4,3,3,5,Promoter,Text Message,Parks & Recreation; Youth Programs,54
+R-0154,2025-03-10,45-54,Female,<1 year,East District,Yes,Yes,No,No,4,3,4,2,3,Passive,Community Meetings,Environmental Issues,41
+R-0155,2025-05-28,45-54,Male,1-3 years,West District,Yes,No,Yes,Yes,3,2,3,2,4,Promoter,Email,Affordable Housing; Public Safety,35
+R-0156,2025-05-04,65+,Male,4-7 years,South District,Yes,No,Yes,No,4,3,4,2,3,Passive,Community Meetings,Healthcare Access; Senior Services,4
+R-0157,2025-05-20,25-34,Prefer not to say,15+ years,East District,No,Yes,Yes,Yes,5,4,4,3,2,Detractor,Newsletter,Environmental Issues,34
+R-0158,2025-03-18,35-44,Female,4-7 years,Central,Yes,No,Yes,No,2,5,4,4,4,Promoter,Social Media,Education; Senior Services; Healthcare Access,21
+R-0159,2025-04-30,25-34,Female,15+ years,West District,No,No,No,Yes,4,4,2,4,5,Promoter,Newsletter,Public Safety; Affordable Housing,34
+R-0160,2025-04-10,18-24,Male,8-15 years,East District,No,No,Yes,No,4,2,3,2,4,Promoter,Social Media,Affordable Housing; Parks & Recreation,42
+R-0161,2025-03-04,25-34,Male,1-3 years,North District,Yes,Yes,Yes,Yes,2,5,5,2,2,Detractor,Email,Education,17
+R-0162,2025-03-09,65+,Female,4-7 years,North District,Yes,No,Yes,No,4,2,4,4,4,Promoter,Text Message,Public Safety; Healthcare Access,32
+R-0163,2025-05-23,55-64,Male,1-3 years,Central,No,No,Yes,Yes,4,3,4,1,4,Promoter,Email,Public Safety; Youth Programs,42
+R-0164,2025-05-18,18-24,Female,<1 year,West District,No,No,Yes,No,3,2,3,3,3,Passive,Email,Public Safety,31
+R-0165,2025-03-26,45-54,Female,15+ years,Central,Yes,Yes,Yes,Yes,3,5,2,3,1,Detractor,Email,Public Transportation; Affordable Housing; Public Safety,24
+R-0166,2025-05-07,35-44,Male,1-3 years,East District,Yes,Yes,No,No,5,4,4,2,5,Promoter,Social Media,Affordable Housing; Public Transportation,13
+R-0167,2025-05-09,45-54,Female,1-3 years,East District,Yes,No,Yes,No,3,4,4,2,4,Promoter,Social Media,Environmental Issues; Education,18
+R-0168,2025-04-29,45-54,Female,<1 year,East District,No,Yes,No,No,2,3,3,3,4,Promoter,Email,Youth Programs,9
+R-0169,2025-05-21,25-34,Female,8-15 years,West District,Yes,Yes,Yes,Yes,3,3,3,1,2,Detractor,Email,Public Safety,43
+R-0170,2025-05-02,65+,Female,4-7 years,South District,No,Yes,Yes,Yes,3,4,4,2,2,Detractor,Social Media,Healthcare Access,30
+R-0171,2025-03-09,35-44,Female,<1 year,East District,No,No,No,No,3,1,3,2,5,Promoter,Email,Education; Affordable Housing,10
+R-0172,2025-04-02,45-54,Female,8-15 years,East District,No,No,No,Yes,4,4,4,3,4,Promoter,Social Media,Public Safety,28
+R-0173,2025-04-03,45-54,Male,1-3 years,West District,Yes,No,Yes,Yes,3,4,4,2,4,Promoter,Email,Local Business Support; Youth Programs,9
+R-0174,2025-03-18,25-34,Male,8-15 years,North District,No,No,No,Yes,4,3,2,4,3,Passive,Email,Parks & Recreation; Affordable Housing; Education,0
+R-0175,2025-05-15,18-24,Male,4-7 years,North District,Yes,Yes,Yes,No,3,3,4,3,4,Promoter,Email,Healthcare Access,47
+R-0176,2025-03-02,35-44,Male,4-7 years,North District,No,No,Yes,No,2,4,3,3,3,Passive,Text Message,Local Business Support; Environmental Issues,46
+R-0177,2025-05-09,55-64,Female,4-7 years,North District,Yes,No,Yes,Yes,3,5,3,3,3,Passive,Text Message,Environmental Issues; Affordable Housing; Local Business Support,6
+R-0178,2025-04-06,55-64,Female,8-15 years,Central,Yes,No,Yes,Yes,3,4,4,2,3,Passive,Website,Youth Programs; Local Business Support; Healthcare Access,18
+R-0179,2025-03-03,45-54,Female,15+ years,West District,No,No,No,Yes,4,3,3,2,4,Promoter,Text Message,Public Transportation; Youth Programs; Affordable Housing,32
+R-0180,2025-05-21,18-24,Female,8-15 years,West District,Yes,No,Yes,Yes,4,3,4,4,3,Passive,Social Media,Affordable Housing; Youth Programs,23
+R-0181,2025-05-10,65+,Male,<1 year,East District,No,Yes,Yes,Yes,3,2,5,3,5,Promoter,Social Media,Youth Programs; Local Business Support; Parks & Recreation,16
+R-0182,2025-03-03,55-64,Female,4-7 years,North District,No,No,No,Yes,4,3,4,3,4,Promoter,Community Meetings,Public Transportation,21
+R-0183,2025-05-09,55-64,Female,1-3 years,East District,No,No,Yes,Yes,4,3,2,4,3,Passive,Community Meetings,Education; Parks & Recreation,25
+R-0184,2025-03-18,35-44,Male,<1 year,Central,Yes,No,No,No,5,3,3,2,5,Promoter,Website,Senior Services; Affordable Housing; Public Safety,20
+R-0185,2025-03-14,65+,Female,1-3 years,East District,No,No,Yes,Yes,3,3,5,4,2,Detractor,Social Media,Affordable Housing; Education; Youth Programs,32
+R-0186,2025-04-17,18-24,Female,1-3 years,West District,No,No,Yes,No,4,4,4,3,4,Promoter,Website,Affordable Housing; Public Transportation; Parks & Recreation,25
+R-0187,2025-03-27,18-24,Male,15+ years,South District,Yes,No,Yes,Yes,4,4,3,2,5,Promoter,Website,Environmental Issues; Healthcare Access; Public Safety,17
+R-0188,2025-03-07,18-24,Male,8-15 years,North District,No,No,Yes,Yes,3,4,4,4,5,Promoter,Website,Senior Services; Local Business Support; Education,29
+R-0189,2025-04-17,25-34,Female,15+ years,West District,Yes,No,Yes,No,4,4,4,1,1,Detractor,Community Meetings,Healthcare Access; Environmental Issues; Senior Services,3
+R-0190,2025-03-27,25-34,Male,8-15 years,East District,Yes,No,Yes,Yes,4,4,4,4,5,Promoter,Community Meetings,Environmental Issues; Healthcare Access; Youth Programs,50
+R-0191,2025-03-29,25-34,Female,1-3 years,South District,Yes,No,Yes,Yes,3,3,4,2,5,Promoter,Website,Youth Programs; Local Business Support,2
+R-0192,2025-05-07,45-54,Female,4-7 years,South District,Yes,Yes,Yes,No,4,4,3,3,5,Promoter,Social Media,Public Transportation,27
+R-0193,2025-03-15,18-24,Male,4-7 years,West District,No,No,No,Yes,5,2,4,5,1,Detractor,Newsletter,Parks & Recreation; Public Transportation,34
+R-0194,2025-03-20,45-54,Female,1-3 years,South District,No,No,Yes,Yes,5,5,4,4,3,Passive,Email,Public Transportation; Local Business Support; Healthcare Access,35
+R-0195,2025-04-20,25-34,Female,4-7 years,East District,Yes,No,Yes,No,3,2,4,2,3,Passive,Email,Affordable Housing,32
+R-0196,2025-03-28,45-54,Male,8-15 years,South District,Yes,Yes,Yes,Yes,4,4,2,3,3,Passive,Social Media,Affordable Housing; Healthcare Access; Local Business Support,47
+R-0197,2025-04-22,18-24,Male,<1 year,West District,No,Yes,Yes,No,5,3,4,3,5,Promoter,Newsletter,Education; Affordable Housing; Environmental Issues,12
+R-0198,2025-03-26,25-34,Female,1-3 years,South District,Yes,No,Yes,Yes,3,4,3,2,3,Passive,Email,Youth Programs,27
+R-0199,2025-03-24,65+,Male,4-7 years,East District,Yes,No,Yes,No,4,3,5,2,5,Promoter,Text Message,Public Safety; Affordable Housing,31
+R-0200,2025-03-19,35-44,Female,8-15 years,Central,No,Yes,No,Yes,4,2,5,3,4,Promoter,Community Meetings,Youth Programs,21
+R-0201,2025-03-03,55-64,Non-binary,8-15 years,West District,No,No,Yes,Yes,4,4,5,4,2,Detractor,Email,Local Business Support; Youth Programs,20
+R-0202,2025-05-12,45-54,Female,8-15 years,West District,No,Yes,No,No,4,4,5,1,2,Detractor,Email,Public Transportation,48
+R-0203,2025-03-30,45-54,Female,<1 year,South District,No,No,No,No,4,3,3,3,3,Passive,Social Media,Education; Parks & Recreation,18
+R-0204,2025-05-25,25-34,Female,1-3 years,Central,Yes,No,Yes,Yes,4,3,5,4,4,Promoter,Text Message,Public Transportation; Affordable Housing; Healthcare Access,21
+R-0205,2025-05-25,45-54,Prefer not to say,1-3 years,South District,Yes,No,Yes,No,5,4,4,3,5,Promoter,Website,Environmental Issues; Parks & Recreation,24
+R-0206,2025-04-23,18-24,Female,1-3 years,Central,No,No,Yes,Yes,3,4,4,2,3,Passive,Newsletter,Public Safety; Senior Services,25
+R-0207,2025-05-23,55-64,Male,8-15 years,Central,No,No,Yes,Yes,4,4,3,4,4,Promoter,Email,Education,31
+R-0208,2025-03-23,65+,Prefer not to say,15+ years,West District,Yes,Yes,Yes,Yes,4,2,3,2,2,Detractor,Text Message,Environmental Issues,25
+R-0209,2025-03-10,55-64,Male,8-15 years,Central,Yes,No,No,No,3,3,4,4,1,Detractor,Email,Healthcare Access; Environmental Issues,34
+R-0210,2025-03-22,18-24,Female,<1 year,East District,Yes,No,Yes,No,4,3,5,5,3,Passive,Social Media,Parks & Recreation,30
+R-0211,2025-03-17,25-34,Male,1-3 years,West District,Yes,Yes,Yes,No,3,5,4,1,4,Promoter,Newsletter,Parks & Recreation,36
+R-0212,2025-05-02,25-34,Male,8-15 years,North District,Yes,No,No,No,4,4,5,3,3,Passive,Social Media,Senior Services; Public Safety; Affordable Housing,49
+R-0213,2025-03-27,18-24,Male,15+ years,Central,Yes,No,Yes,Yes,5,3,5,3,2,Detractor,Social Media,Affordable Housing; Youth Programs,16
+R-0214,2025-05-04,45-54,Female,8-15 years,Central,Yes,No,Yes,Yes,5,5,3,3,4,Promoter,Social Media,Education; Parks & Recreation,53
+R-0215,2025-05-15,55-64,Female,1-3 years,North District,Yes,No,Yes,Yes,5,3,4,2,5,Promoter,Website,Healthcare Access; Affordable Housing,22
+R-0216,2025-05-13,25-34,Female,4-7 years,South District,Yes,Yes,Yes,Yes,3,3,3,3,3,Passive,Social Media,Education,38
+R-0217,2025-03-18,55-64,Female,8-15 years,East District,Yes,Yes,No,No,5,4,4,1,3,Passive,Email,Healthcare Access,31
+R-0218,2025-03-13,55-64,Male,15+ years,West District,No,No,Yes,Yes,3,2,3,3,3,Passive,Social Media,Healthcare Access; Environmental Issues; Youth Programs,24
+R-0219,2025-05-13,18-24,Female,1-3 years,North District,No,No,Yes,No,4,4,4,4,5,Promoter,Community Meetings,Youth Programs; Environmental Issues; Affordable Housing,0
+R-0220,2025-03-18,55-64,Female,1-3 years,Central,No,No,No,No,5,4,5,2,3,Passive,Community Meetings,Senior Services; Affordable Housing; Education,53
+R-0221,2025-05-15,65+,Female,<1 year,South District,Yes,No,Yes,No,3,3,5,2,4,Promoter,Website,Healthcare Access; Parks & Recreation; Youth Programs,17
+R-0222,2025-03-31,25-34,Female,1-3 years,Central,No,No,No,No,4,2,4,2,5,Promoter,Social Media,Education; Affordable Housing; Public Safety,17
+R-0223,2025-04-11,45-54,Female,15+ years,West District,Yes,No,Yes,No,4,4,4,3,5,Promoter,Newsletter,Senior Services; Affordable Housing; Parks & Recreation,44
+R-0224,2025-04-08,45-54,Male,8-15 years,East District,No,No,Yes,Yes,3,5,4,3,2,Detractor,Newsletter,Public Safety,29
+R-0225,2025-05-24,45-54,Female,15+ years,South District,No,Yes,Yes,No,3,3,4,3,5,Promoter,Social Media,Environmental Issues; Parks & Recreation; Public Transportation,57
+R-0226,2025-05-13,18-24,Female,<1 year,North District,Yes,No,Yes,Yes,4,2,4,3,4,Promoter,Social Media,Senior Services; Environmental Issues; Public Safety,54
+R-0227,2025-03-14,45-54,Male,4-7 years,North District,Yes,Yes,No,No,3,4,4,2,4,Promoter,Social Media,Affordable Housing,39
+R-0228,2025-03-08,45-54,Female,8-15 years,West District,No,Yes,Yes,Yes,5,2,4,1,5,Promoter,Email,Healthcare Access; Education,32
+R-0229,2025-05-06,55-64,Female,8-15 years,West District,Yes,No,Yes,No,5,1,3,4,3,Passive,Email,Affordable Housing; Youth Programs; Environmental Issues,40
+R-0230,2025-03-27,55-64,Non-binary,<1 year,Central,Yes,No,No,Yes,2,3,4,5,3,Passive,Email,Senior Services,9
+R-0231,2025-04-22,25-34,Male,4-7 years,South District,Yes,Yes,Yes,No,3,3,5,1,3,Passive,Email,Local Business Support,31
+R-0232,2025-03-11,45-54,Male,8-15 years,Central,Yes,Yes,Yes,No,3,3,4,2,4,Promoter,Email,Senior Services; Affordable Housing,31
+R-0233,2025-03-08,55-64,Female,8-15 years,South District,No,Yes,Yes,Yes,3,3,3,3,3,Passive,Social Media,Affordable Housing,21
+R-0234,2025-05-12,65+,Female,4-7 years,Central,No,No,Yes,No,3,4,5,4,4,Promoter,Email,Education; Senior Services,32
+R-0235,2025-05-07,25-34,Female,1-3 years,Central,No,No,Yes,No,4,3,3,4,2,Detractor,Website,Local Business Support; Education,7
+R-0236,2025-05-03,18-24,Female,15+ years,North District,Yes,Yes,Yes,No,3,3,1,4,3,Passive,Social Media,Public Safety; Senior Services,42
+R-0237,2025-05-26,45-54,Female,4-7 years,Central,Yes,No,No,Yes,2,3,4,3,3,Passive,Email,Education; Youth Programs; Public Transportation,48
+R-0238,2025-05-12,25-34,Female,8-15 years,West District,Yes,No,No,Yes,3,4,4,3,3,Passive,Newsletter,Affordable Housing; Environmental Issues; Parks & Recreation,9
+R-0239,2025-04-26,45-54,Male,4-7 years,West District,Yes,Yes,No,Yes,4,4,4,3,4,Promoter,Newsletter,Public Transportation; Education; Youth Programs,31
+R-0240,2025-03-29,65+,Female,<1 year,Central,Yes,No,No,Yes,3,4,5,3,3,Passive,Website,Youth Programs; Education,51
+R-0241,2025-03-21,35-44,Female,1-3 years,East District,No,Yes,No,No,3,4,4,4,3,Passive,Email,Education,35
+R-0242,2025-04-17,25-34,Male,<1 year,East District,No,Yes,Yes,No,5,1,4,4,1,Detractor,Social Media,Parks & Recreation,13
+R-0243,2025-05-13,35-44,Female,1-3 years,South District,No,No,Yes,No,5,2,2,4,5,Promoter,Newsletter,Local Business Support,14
+R-0244,2025-05-19,45-54,Female,1-3 years,Central,No,Yes,Yes,Yes,2,3,3,3,3,Passive,Community Meetings,Affordable Housing; Parks & Recreation; Environmental Issues,41
+R-0245,2025-03-22,18-24,Female,4-7 years,Central,No,No,Yes,Yes,2,4,4,4,3,Passive,Community Meetings,Affordable Housing; Public Safety,56
+R-0246,2025-03-02,35-44,Male,1-3 years,North District,No,No,Yes,No,4,2,4,2,3,Passive,Website,Affordable Housing,12
+R-0247,2025-03-01,18-24,Male,4-7 years,West District,No,No,No,No,3,5,3,3,5,Promoter,Website,Education; Healthcare Access,29
+R-0248,2025-05-12,45-54,Male,15+ years,South District,No,Yes,No,Yes,3,4,3,1,3,Passive,Email,Healthcare Access,17
+R-0249,2025-05-20,55-64,Male,<1 year,North District,No,No,Yes,Yes,3,3,4,2,4,Promoter,Social Media,Environmental Issues; Affordable Housing; Public Transportation,24
+R-0250,2025-05-09,35-44,Female,<1 year,North District,No,Yes,Yes,Yes,4,4,2,4,5,Promoter,Website,Environmental Issues; Public Transportation,33
+R-0251,2025-05-21,35-44,Female,8-15 years,East District,Yes,No,Yes,No,1,3,2,3,5,Promoter,Email,Parks & Recreation; Affordable Housing; Environmental Issues,28
+R-0252,2025-04-09,35-44,Male,4-7 years,South District,Yes,No,Yes,Yes,2,3,4,3,5,Promoter,Social Media,Public Transportation; Healthcare Access; Senior Services,18
+R-0253,2025-05-02,25-34,Male,4-7 years,South District,No,No,No,No,2,4,4,1,4,Promoter,Newsletter,Affordable Housing; Environmental Issues; Healthcare Access,60
+R-0254,2025-05-09,25-34,Male,1-3 years,North District,Yes,No,Yes,No,5,3,3,5,2,Detractor,Email,Education; Affordable Housing,26
+R-0255,2025-04-18,25-34,Male,4-7 years,South District,No,No,Yes,Yes,3,2,2,4,5,Promoter,Community Meetings,Youth Programs; Public Transportation; Public Safety,26
+R-0256,2025-05-08,35-44,Female,1-3 years,West District,Yes,No,Yes,No,2,3,4,3,5,Promoter,Website,Public Transportation,45
+R-0257,2025-05-19,18-24,Female,15+ years,North District,Yes,No,Yes,Yes,4,3,3,3,4,Promoter,Community Meetings,Education; Youth Programs; Senior Services,28
+R-0258,2025-03-17,55-64,Male,15+ years,East District,Yes,Yes,No,No,4,2,4,3,4,Promoter,Email,Affordable Housing; Environmental Issues,25
+R-0259,2025-05-16,45-54,Female,1-3 years,West District,Yes,No,Yes,Yes,3,5,4,5,4,Promoter,Email,Environmental Issues; Education; Parks & Recreation,42
+R-0260,2025-05-27,25-34,Female,<1 year,North District,Yes,Yes,Yes,No,3,2,4,3,3,Passive,Social Media,Youth Programs; Healthcare Access; Parks & Recreation,13
+R-0261,2025-03-27,18-24,Male,15+ years,South District,Yes,No,Yes,Yes,4,5,4,1,5,Promoter,Email,Public Safety,39
+R-0262,2025-05-24,55-64,Male,1-3 years,Central,No,Yes,Yes,No,5,4,3,3,5,Promoter,Newsletter,Parks & Recreation,44
+R-0263,2025-04-16,18-24,Male,8-15 years,Central,Yes,Yes,Yes,No,4,2,5,4,2,Detractor,Email,Local Business Support,38
+R-0264,2025-03-24,18-24,Female,15+ years,Central,Yes,Yes,Yes,Yes,4,3,5,4,5,Promoter,Social Media,Affordable Housing; Public Transportation,26
+R-0265,2025-05-13,18-24,Female,8-15 years,North District,No,No,Yes,No,4,5,4,3,4,Promoter,Newsletter,Senior Services; Youth Programs; Healthcare Access,28
+R-0266,2025-05-25,18-24,Female,15+ years,West District,Yes,Yes,Yes,Yes,3,3,5,4,4,Promoter,Newsletter,Healthcare Access; Affordable Housing; Environmental Issues,3
+R-0267,2025-04-13,65+,Male,4-7 years,East District,Yes,No,Yes,No,3,2,3,3,4,Promoter,Text Message,Public Safety; Environmental Issues; Local Business Support,26
+R-0268,2025-04-19,25-34,Non-binary,15+ years,North District,Yes,Yes,No,No,4,3,5,4,5,Promoter,Email,Youth Programs; Education,33
+R-0269,2025-03-09,25-34,Female,4-7 years,East District,No,Yes,No,No,3,5,4,1,5,Promoter,Social Media,Youth Programs,41
+R-0270,2025-04-15,55-64,Male,1-3 years,Central,Yes,Yes,No,No,3,2,3,2,4,Promoter,Community Meetings,Public Safety; Youth Programs,30
+R-0271,2025-03-17,45-54,Female,4-7 years,Central,Yes,No,No,No,4,4,4,4,2,Detractor,Social Media,Public Transportation; Public Safety; Local Business Support,23
+R-0272,2025-05-09,25-34,Female,1-3 years,South District,No,Yes,No,No,4,3,3,3,4,Promoter,Text Message,Affordable Housing; Education; Healthcare Access,16
+R-0273,2025-03-11,35-44,Female,8-15 years,North District,Yes,No,Yes,Yes,4,3,3,3,4,Promoter,Social Media,Youth Programs; Public Safety; Public Transportation,28
+R-0274,2025-05-22,65+,Female,15+ years,Central,Yes,Yes,Yes,No,2,3,4,5,2,Detractor,Website,Youth Programs,30
+R-0275,2025-03-20,35-44,Female,1-3 years,Central,Yes,No,Yes,No,4,3,5,3,4,Promoter,Email,Public Safety; Local Business Support,46
+R-0276,2025-03-24,45-54,Female,1-3 years,East District,No,No,Yes,No,3,4,4,3,2,Detractor,Newsletter,Parks & Recreation,28
+R-0277,2025-04-04,18-24,Male,4-7 years,South District,Yes,Yes,Yes,Yes,3,4,4,2,4,Promoter,Newsletter,Environmental Issues,21
+R-0278,2025-03-11,45-54,Female,4-7 years,East District,Yes,No,Yes,No,3,2,2,2,5,Promoter,Website,Local Business Support,27
+R-0279,2025-04-18,55-64,Male,15+ years,West District,Yes,Yes,Yes,Yes,5,5,4,3,3,Passive,Social Media,Local Business Support; Public Transportation,21
+R-0280,2025-05-15,55-64,Male,15+ years,East District,No,No,Yes,Yes,4,2,5,1,5,Promoter,Text Message,Youth Programs; Education,25
+R-0281,2025-04-17,45-54,Female,15+ years,South District,Yes,Yes,No,Yes,3,4,5,1,4,Promoter,Community Meetings,Affordable Housing; Local Business Support,0
+R-0282,2025-04-09,35-44,Female,8-15 years,South District,Yes,No,Yes,No,3,4,4,4,4,Promoter,Community Meetings,Youth Programs; Local Business Support,5
+R-0283,2025-05-29,18-24,Male,8-15 years,South District,Yes,No,Yes,Yes,4,5,3,3,2,Detractor,Email,Environmental Issues; Parks & Recreation; Public Safety,11
+R-0284,2025-04-19,35-44,Female,1-3 years,North District,No,Yes,Yes,No,3,4,3,4,4,Promoter,Text Message,Local Business Support; Public Safety,35
+R-0285,2025-04-28,55-64,Female,4-7 years,South District,No,Yes,Yes,Yes,5,4,4,3,4,Promoter,Email,Public Safety; Affordable Housing; Parks & Recreation,27
+R-0286,2025-04-13,25-34,Female,<1 year,Central,Yes,No,No,Yes,2,3,3,3,4,Promoter,Website,Youth Programs; Environmental Issues; Senior Services,30
+R-0287,2025-03-08,25-34,Prefer not to say,15+ years,North District,No,Yes,Yes,No,2,4,3,4,4,Promoter,Community Meetings,Education; Affordable Housing,46
+R-0288,2025-05-19,35-44,Male,1-3 years,West District,No,Yes,Yes,Yes,3,4,5,4,5,Promoter,Community Meetings,Healthcare Access; Environmental Issues; Parks & Recreation,13
+R-0289,2025-05-27,55-64,Female,<1 year,West District,Yes,Yes,Yes,Yes,4,5,3,2,4,Promoter,Email,Public Safety,45
+R-0290,2025-04-21,65+,Female,1-3 years,East District,No,No,Yes,No,4,3,5,4,4,Promoter,Newsletter,Youth Programs; Education; Environmental Issues,34
+R-0291,2025-04-20,18-24,Female,1-3 years,East District,Yes,No,No,Yes,4,5,3,2,5,Promoter,Email,Public Transportation; Healthcare Access,18
+R-0292,2025-05-03,25-34,Female,8-15 years,South District,No,No,Yes,No,5,4,4,3,4,Promoter,Text Message,Local Business Support; Affordable Housing; Education,50
+R-0293,2025-05-27,55-64,Male,<1 year,West District,Yes,Yes,Yes,Yes,3,4,3,5,5,Promoter,Newsletter,Public Safety,7
+R-0294,2025-05-09,45-54,Male,1-3 years,West District,Yes,Yes,Yes,No,3,3,4,3,4,Promoter,Email,Youth Programs,12
+R-0295,2025-03-26,45-54,Female,15+ years,West District,Yes,No,Yes,No,2,4,3,5,4,Promoter,Newsletter,Affordable Housing,25
+R-0296,2025-03-01,65+,Female,15+ years,East District,No,Yes,Yes,No,4,2,4,3,3,Passive,Community Meetings,Local Business Support,34
+R-0297,2025-05-27,65+,Female,8-15 years,Central,No,No,No,Yes,4,2,4,4,4,Promoter,Social Media,Public Safety; Youth Programs; Local Business Support,25
+R-0298,2025-04-20,55-64,Male,4-7 years,Central,Yes,No,Yes,No,3,4,3,3,5,Promoter,Newsletter,Youth Programs; Environmental Issues; Education,0
+R-0299,2025-03-12,55-64,Male,1-3 years,East District,Yes,Yes,No,Yes,5,2,4,3,3,Passive,Newsletter,Environmental Issues,24
+R-0300,2025-04-24,35-44,Male,15+ years,West District,Yes,No,Yes,Yes,4,5,5,2,4,Promoter,Social Media,Public Safety,27
+R-0301,2025-03-16,45-54,Male,8-15 years,South District,Yes,Yes,No,No,5,3,3,2,4,Promoter,Newsletter,Public Safety; Public Transportation; Senior Services,66
+R-0302,2025-03-10,25-34,Female,4-7 years,Central,No,Yes,Yes,No,4,4,5,3,2,Detractor,Newsletter,Healthcare Access; Youth Programs; Environmental Issues,49
+R-0303,2025-05-18,55-64,Male,1-3 years,West District,No,No,Yes,No,3,3,4,1,4,Promoter,Text Message,Public Safety,30
+R-0304,2025-03-16,55-64,Female,1-3 years,Central,Yes,Yes,Yes,No,3,4,4,2,5,Promoter,Text Message,Senior Services,12
+R-0305,2025-05-07,45-54,Male,4-7 years,South District,Yes,No,No,Yes,2,3,5,4,3,Passive,Email,Environmental Issues; Public Transportation,33
+R-0306,2025-03-07,35-44,Female,1-3 years,Central,No,No,Yes,Yes,2,3,2,2,2,Detractor,Text Message,Education; Affordable Housing; Youth Programs,11
+R-0307,2025-04-08,35-44,Female,<1 year,North District,Yes,No,Yes,No,4,3,3,2,4,Promoter,Website,Parks & Recreation; Environmental Issues,31
+R-0308,2025-04-07,35-44,Non-binary,4-7 years,East District,No,No,Yes,No,4,4,2,2,3,Passive,Social Media,Senior Services; Environmental Issues; Affordable Housing,34
+R-0309,2025-04-29,18-24,Male,4-7 years,North District,No,No,Yes,No,5,5,4,3,5,Promoter,Website,Youth Programs; Affordable Housing; Public Safety,22
+R-0310,2025-05-09,55-64,Female,1-3 years,North District,Yes,Yes,Yes,No,4,5,4,3,3,Passive,Email,Public Transportation,32
+R-0311,2025-04-17,35-44,Female,4-7 years,West District,No,No,Yes,No,3,4,5,3,4,Promoter,Email,Parks & Recreation,23
+R-0312,2025-03-23,35-44,Male,1-3 years,North District,Yes,No,No,Yes,3,3,4,3,3,Passive,Social Media,Environmental Issues; Education; Public Safety,20
+R-0313,2025-05-19,35-44,Female,4-7 years,South District,Yes,Yes,No,No,4,2,5,5,4,Promoter,Email,Senior Services; Healthcare Access; Youth Programs,51
+R-0314,2025-05-18,45-54,Female,8-15 years,North District,Yes,Yes,Yes,Yes,4,4,5,3,3,Passive,Email,Public Safety; Public Transportation,37
+R-0315,2025-05-17,35-44,Female,4-7 years,Central,Yes,No,Yes,No,3,4,3,1,3,Passive,Social Media,Parks & Recreation; Public Transportation,24
+R-0316,2025-03-07,55-64,Male,1-3 years,North District,Yes,Yes,Yes,No,4,3,4,3,3,Passive,Website,Public Safety; Local Business Support; Environmental Issues,17
+R-0317,2025-03-06,65+,Female,8-15 years,South District,Yes,Yes,Yes,Yes,4,4,5,3,3,Passive,Social Media,Youth Programs; Public Safety; Local Business Support,31
+R-0318,2025-04-01,35-44,Female,4-7 years,Central,No,Yes,Yes,No,2,5,4,3,5,Promoter,Website,Healthcare Access; Parks & Recreation; Youth Programs,37
+R-0319,2025-03-17,18-24,Female,4-7 years,West District,Yes,No,No,Yes,4,3,4,1,2,Detractor,Social Media,Healthcare Access; Senior Services,41
+R-0320,2025-03-21,55-64,Male,8-15 years,West District,Yes,No,Yes,Yes,4,4,4,4,3,Passive,Social Media,Affordable Housing; Public Transportation,50
+R-0321,2025-05-02,65+,Female,8-15 years,Central,No,No,No,Yes,3,4,2,3,3,Passive,Email,Youth Programs,35
+R-0322,2025-05-26,25-34,Male,15+ years,North District,No,No,Yes,No,3,2,3,3,2,Detractor,Email,Local Business Support,12
+R-0323,2025-05-11,45-54,Non-binary,15+ years,West District,No,No,Yes,Yes,5,3,4,1,5,Promoter,Text Message,Affordable Housing; Local Business Support; Parks & Recreation,58
+R-0324,2025-03-16,55-64,Female,8-15 years,West District,No,No,Yes,No,5,3,4,3,1,Detractor,Newsletter,Local Business Support; Environmental Issues; Senior Services,45
+R-0325,2025-04-25,65+,Female,8-15 years,West District,No,No,Yes,Yes,5,4,3,3,5,Promoter,Community Meetings,Healthcare Access,41
+R-0326,2025-05-16,18-24,Male,1-3 years,West District,No,No,No,Yes,3,3,4,4,2,Detractor,Text Message,Youth Programs; Senior Services,48
+R-0327,2025-05-18,18-24,Female,8-15 years,North District,No,No,No,Yes,3,3,4,3,4,Promoter,Newsletter,Youth Programs; Affordable Housing,6
+R-0328,2025-04-16,65+,Male,1-3 years,North District,Yes,No,No,Yes,4,2,4,2,5,Promoter,Social Media,Education,23
+R-0329,2025-03-11,18-24,Female,1-3 years,West District,Yes,No,Yes,Yes,3,3,4,3,1,Detractor,Text Message,Healthcare Access; Affordable Housing,21
+R-0330,2025-03-25,25-34,Male,1-3 years,West District,Yes,Yes,Yes,Yes,3,3,4,2,2,Detractor,Newsletter,Local Business Support; Parks & Recreation,46
+R-0331,2025-05-12,45-54,Female,4-7 years,South District,Yes,Yes,Yes,Yes,2,4,4,3,5,Promoter,Email,Affordable Housing,11
+R-0332,2025-04-07,35-44,Male,<1 year,North District,Yes,Yes,No,Yes,5,4,3,2,4,Promoter,Text Message,Parks & Recreation; Affordable Housing; Youth Programs,23
+R-0333,2025-03-27,55-64,Male,8-15 years,East District,No,No,Yes,No,5,4,3,3,3,Passive,Social Media,Environmental Issues,51
+R-0334,2025-03-12,25-34,Female,8-15 years,North District,Yes,No,No,Yes,4,4,4,3,4,Promoter,Text Message,Healthcare Access; Education; Senior Services,38
+R-0335,2025-04-25,65+,Male,8-15 years,West District,Yes,No,Yes,No,4,3,2,3,2,Detractor,Text Message,Public Safety; Affordable Housing,23
+R-0336,2025-04-24,25-34,Male,1-3 years,South District,No,Yes,No,Yes,3,3,4,2,4,Promoter,Website,Parks & Recreation,56
+R-0337,2025-05-20,55-64,Female,8-15 years,Central,Yes,Yes,Yes,Yes,3,5,3,2,5,Promoter,Email,Affordable Housing; Environmental Issues,9
+R-0338,2025-04-30,18-24,Female,15+ years,North District,No,No,No,Yes,4,1,3,3,3,Passive,Newsletter,Public Transportation; Local Business Support; Senior Services,35
+R-0339,2025-05-02,35-44,Female,<1 year,East District,No,No,No,Yes,3,3,4,2,4,Promoter,Social Media,Senior Services; Youth Programs; Environmental Issues,25
+R-0340,2025-04-09,18-24,Female,1-3 years,North District,Yes,Yes,Yes,No,5,4,3,3,5,Promoter,Text Message,Youth Programs; Environmental Issues; Affordable Housing,36
+R-0341,2025-05-05,25-34,Male,1-3 years,West District,Yes,Yes,Yes,Yes,3,5,3,3,5,Promoter,Email,Environmental Issues,24
+R-0342,2025-05-11,25-34,Female,4-7 years,East District,No,No,Yes,Yes,3,2,3,1,3,Passive,Text Message,Parks & Recreation; Public Safety,16
+R-0343,2025-05-22,45-54,Male,1-3 years,South District,Yes,No,Yes,Yes,5,4,4,3,4,Promoter,Website,Parks & Recreation,31
+R-0344,2025-05-08,35-44,Non-binary,4-7 years,Central,Yes,Yes,Yes,No,3,4,5,4,3,Passive,Social Media,Youth Programs,9
+R-0345,2025-05-09,18-24,Prefer not to say,1-3 years,West District,Yes,Yes,Yes,No,4,3,2,3,3,Passive,Community Meetings,Public Safety; Youth Programs; Local Business Support,36
+R-0346,2025-04-30,65+,Male,8-15 years,South District,Yes,Yes,Yes,No,3,1,4,4,3,Passive,Community Meetings,Local Business Support; Public Safety,23
+R-0347,2025-04-30,65+,Male,4-7 years,Central,Yes,No,Yes,No,2,3,4,3,3,Passive,Text Message,Senior Services,42
+R-0348,2025-05-07,65+,Female,8-15 years,South District,Yes,No,Yes,Yes,4,2,5,2,2,Detractor,Email,Parks & Recreation,22
+R-0349,2025-04-23,25-34,Non-binary,1-3 years,Central,Yes,No,No,No,2,4,3,2,1,Detractor,Text Message,Affordable Housing; Environmental Issues,18
+R-0350,2025-04-08,35-44,Female,8-15 years,South District,No,No,Yes,Yes,5,3,2,4,3,Passive,Social Media,Senior Services; Healthcare Access,34
+R-0351,2025-04-23,25-34,Male,8-15 years,Central,No,No,No,No,2,5,5,4,4,Promoter,Social Media,Affordable Housing; Local Business Support,46
+R-0352,2025-03-15,18-24,Male,8-15 years,North District,Yes,Yes,Yes,Yes,2,4,3,4,5,Promoter,Text Message,Affordable Housing; Youth Programs,0
+R-0353,2025-03-25,18-24,Male,<1 year,West District,No,No,Yes,No,4,3,4,3,3,Passive,Email,Local Business Support,30
+R-0354,2025-04-17,35-44,Male,15+ years,South District,Yes,No,No,Yes,4,3,3,3,3,Passive,Email,Public Safety,37
+R-0355,2025-05-29,18-24,Female,4-7 years,East District,No,No,Yes,Yes,4,2,3,3,4,Promoter,Newsletter,Public Safety; Healthcare Access,7
+R-0356,2025-04-11,25-34,Female,1-3 years,West District,No,Yes,Yes,No,3,4,3,3,4,Promoter,Newsletter,Education; Environmental Issues; Senior Services,15
+R-0357,2025-04-11,55-64,Female,4-7 years,North District,No,Yes,Yes,No,4,5,5,3,3,Passive,Email,Parks & Recreation; Public Safety; Youth Programs,38
+R-0358,2025-03-14,35-44,Female,4-7 years,South District,Yes,No,No,Yes,2,3,5,3,3,Passive,Newsletter,Affordable Housing; Senior Services,16
+R-0359,2025-04-10,25-34,Female,4-7 years,North District,No,No,Yes,Yes,3,4,3,2,5,Promoter,Social Media,Education; Senior Services; Public Safety,19
+R-0360,2025-05-02,45-54,Male,1-3 years,West District,Yes,No,Yes,Yes,3,2,4,2,3,Passive,Email,Public Safety,54
+R-0361,2025-04-05,25-34,Male,1-3 years,South District,Yes,No,Yes,No,3,4,3,4,3,Passive,Email,Affordable Housing; Parks & Recreation,14
+R-0362,2025-04-09,35-44,Female,4-7 years,East District,Yes,Yes,Yes,No,4,5,4,3,2,Detractor,Email,Affordable Housing,15
+R-0363,2025-05-07,25-34,Female,8-15 years,South District,Yes,No,No,Yes,3,2,4,1,4,Promoter,Social Media,Healthcare Access; Education,0
+R-0364,2025-04-30,35-44,Female,4-7 years,South District,No,Yes,Yes,Yes,4,5,4,3,3,Passive,Social Media,Public Safety; Public Transportation; Local Business Support,12
+R-0365,2025-04-04,45-54,Female,<1 year,Central,Yes,No,Yes,Yes,4,5,3,1,5,Promoter,Social Media,Youth Programs; Local Business Support; Public Safety,10
+R-0366,2025-03-18,35-44,Female,4-7 years,East District,Yes,No,No,No,2,1,4,5,3,Passive,Website,Local Business Support; Parks & Recreation; Public Transportation,54
+R-0367,2025-05-18,35-44,Male,1-3 years,West District,No,No,Yes,Yes,3,2,4,4,4,Promoter,Social Media,Affordable Housing; Parks & Recreation,46
+R-0368,2025-03-22,55-64,Female,<1 year,West District,Yes,No,Yes,Yes,3,2,4,4,5,Promoter,Email,Youth Programs; Public Transportation; Public Safety,9
+R-0369,2025-04-10,55-64,Female,15+ years,Central,No,No,Yes,No,3,4,3,2,5,Promoter,Website,Senior Services,57
+R-0370,2025-03-09,25-34,Female,1-3 years,South District,Yes,Yes,Yes,No,4,3,5,2,2,Detractor,Community Meetings,Parks & Recreation; Local Business Support,40
+R-0371,2025-03-25,18-24,Male,4-7 years,North District,No,No,Yes,No,2,3,3,3,5,Promoter,Website,Affordable Housing,25
+R-0372,2025-05-21,18-24,Female,4-7 years,East District,No,No,Yes,Yes,4,4,4,3,4,Promoter,Social Media,Public Safety; Parks & Recreation; Education,40
+R-0373,2025-03-09,65+,Female,<1 year,North District,Yes,Yes,Yes,Yes,4,3,4,2,3,Passive,Community Meetings,Local Business Support; Affordable Housing,34
+R-0374,2025-05-02,65+,Female,15+ years,North District,Yes,Yes,No,No,3,4,5,3,3,Passive,Social Media,Education,17
+R-0375,2025-05-08,25-34,Male,15+ years,Central,Yes,No,Yes,No,2,3,2,4,3,Passive,Website,Senior Services; Youth Programs; Local Business Support,2
+R-0376,2025-03-28,65+,Female,1-3 years,West District,Yes,No,No,No,4,5,5,4,3,Passive,Email,Environmental Issues,15
+R-0377,2025-04-07,25-34,Male,4-7 years,East District,Yes,No,Yes,Yes,3,3,4,2,1,Detractor,Website,Healthcare Access; Public Transportation,28
+R-0378,2025-03-05,35-44,Female,4-7 years,North District,No,No,Yes,Yes,4,5,3,1,4,Promoter,Social Media,Parks & Recreation; Public Safety; Affordable Housing,23
+R-0379,2025-03-24,35-44,Male,1-3 years,West District,Yes,No,Yes,No,4,3,4,3,4,Promoter,Newsletter,Public Transportation,17
+R-0380,2025-03-31,65+,Female,8-15 years,East District,No,No,Yes,No,4,3,5,2,3,Passive,Community Meetings,Affordable Housing,43
+R-0381,2025-03-05,18-24,Female,8-15 years,North District,No,No,Yes,No,3,4,4,3,3,Passive,Newsletter,Youth Programs; Public Safety; Senior Services,12
+R-0382,2025-05-10,25-34,Male,8-15 years,Central,Yes,No,No,No,5,4,3,5,5,Promoter,Email,Senior Services,41
+R-0383,2025-04-29,45-54,Male,8-15 years,Central,Yes,No,No,No,2,1,3,5,4,Promoter,Website,Affordable Housing,21
+R-0384,2025-05-20,18-24,Female,<1 year,Central,No,No,Yes,No,3,4,5,3,3,Passive,Social Media,Education,30
+R-0385,2025-04-26,25-34,Female,1-3 years,Central,Yes,No,No,No,4,2,3,4,5,Promoter,Email,Public Transportation; Public Safety; Healthcare Access,12
+R-0386,2025-03-15,35-44,Prefer not to say,4-7 years,East District,Yes,Yes,Yes,Yes,2,3,4,5,3,Passive,Newsletter,Public Transportation; Senior Services; Public Safety,28
+R-0387,2025-03-08,65+,Female,8-15 years,South District,Yes,No,Yes,Yes,4,4,4,3,3,Passive,Email,Affordable Housing; Environmental Issues,17
+R-0388,2025-05-23,55-64,Female,4-7 years,West District,No,No,Yes,Yes,3,3,5,3,3,Passive,Community Meetings,Education; Youth Programs; Affordable Housing,2
+R-0389,2025-04-29,55-64,Male,4-7 years,North District,Yes,No,No,No,4,4,4,4,3,Passive,Newsletter,Public Safety; Environmental Issues; Parks & Recreation,28
+R-0390,2025-03-19,55-64,Female,15+ years,West District,Yes,Yes,Yes,No,3,3,5,3,4,Promoter,Email,Healthcare Access; Youth Programs,27
+R-0391,2025-05-27,45-54,Female,<1 year,North District,No,Yes,No,No,3,5,3,2,4,Promoter,Email,Affordable Housing; Public Transportation; Environmental Issues,40
+R-0392,2025-03-04,55-64,Female,1-3 years,North District,No,No,Yes,No,4,3,3,2,3,Passive,Email,Public Safety; Environmental Issues,32
+R-0393,2025-04-20,45-54,Female,1-3 years,West District,No,No,No,Yes,4,2,5,3,3,Passive,Newsletter,Public Transportation; Public Safety; Environmental Issues,13
+R-0394,2025-03-12,45-54,Female,15+ years,South District,Yes,Yes,Yes,Yes,3,2,4,2,4,Promoter,Newsletter,Senior Services; Affordable Housing,19
+R-0395,2025-03-02,25-34,Male,1-3 years,West District,Yes,No,Yes,Yes,5,2,2,4,3,Passive,Website,Public Safety,0
+R-0396,2025-03-02,25-34,Female,<1 year,West District,Yes,Yes,No,No,4,3,4,3,3,Passive,Social Media,Senior Services,12
+R-0397,2025-03-29,55-64,Female,4-7 years,Central,Yes,No,Yes,No,3,3,4,5,3,Passive,Email,Parks & Recreation,47
+R-0398,2025-03-22,25-34,Male,8-15 years,West District,No,No,Yes,No,4,4,3,4,3,Passive,Community Meetings,Education; Affordable Housing,51
+R-0399,2025-05-10,65+,Male,1-3 years,Central,Yes,Yes,No,Yes,4,4,4,2,4,Promoter,Text Message,Senior Services; Public Transportation; Youth Programs,39
+R-0400,2025-05-09,45-54,Male,15+ years,West District,No,No,Yes,Yes,5,3,4,4,2,Detractor,Newsletter,Parks & Recreation; Affordable Housing; Education,33
+R-0401,2025-05-16,25-34,Female,1-3 years,Central,Yes,Yes,Yes,No,5,4,3,3,4,Promoter,Social Media,Environmental Issues,37
+R-0402,2025-04-13,65+,Male,8-15 years,Central,No,No,Yes,No,3,3,3,4,3,Passive,Email,Public Safety,35
+R-0403,2025-03-06,25-34,Male,1-3 years,North District,No,Yes,Yes,No,5,4,3,4,3,Passive,Newsletter,Public Safety; Local Business Support; Public Transportation,2
+R-0404,2025-05-11,35-44,Female,15+ years,South District,No,No,Yes,Yes,5,4,4,3,3,Passive,Text Message,Local Business Support; Public Transportation,15
+R-0405,2025-05-06,18-24,Male,1-3 years,South District,No,Yes,Yes,Yes,4,4,3,4,3,Passive,Email,Local Business Support; Senior Services,46
+R-0406,2025-03-09,65+,Female,8-15 years,South District,Yes,Yes,No,No,4,3,4,2,3,Passive,Newsletter,Education; Affordable Housing,46
+R-0407,2025-04-18,45-54,Female,15+ years,North District,No,No,No,No,1,2,2,3,4,Promoter,Newsletter,Affordable Housing; Education; Parks & Recreation,32
+R-0408,2025-05-07,55-64,Female,1-3 years,Central,Yes,Yes,No,Yes,3,3,4,3,3,Passive,Website,Affordable Housing; Public Transportation; Public Safety,24
+R-0409,2025-05-23,25-34,Male,<1 year,North District,No,No,Yes,Yes,5,4,4,3,3,Passive,Social Media,Education; Environmental Issues; Parks & Recreation,22
+R-0410,2025-03-13,55-64,Male,4-7 years,North District,No,No,Yes,Yes,2,1,3,3,5,Promoter,Social Media,Affordable Housing,20
+R-0411,2025-05-03,45-54,Male,4-7 years,West District,No,No,No,Yes,3,3,5,2,5,Promoter,Email,Parks & Recreation; Education,14
+R-0412,2025-03-30,45-54,Female,4-7 years,South District,No,Yes,No,Yes,4,4,5,4,4,Promoter,Email,Public Safety,0
+R-0413,2025-04-24,65+,Prefer not to say,8-15 years,South District,Yes,No,No,No,4,3,5,2,5,Promoter,Newsletter,Affordable Housing; Public Transportation,30
+R-0414,2025-05-24,35-44,Male,4-7 years,Central,No,Yes,Yes,No,5,2,3,4,4,Promoter,Email,Local Business Support; Youth Programs; Public Safety,21
+R-0415,2025-04-29,35-44,Female,4-7 years,West District,Yes,No,Yes,No,2,5,5,4,3,Passive,Website,Environmental Issues; Public Safety,25
+R-0416,2025-05-05,45-54,Female,4-7 years,East District,Yes,No,No,Yes,4,5,4,4,4,Promoter,Social Media,Affordable Housing; Environmental Issues,53
+R-0417,2025-05-29,55-64,Male,4-7 years,North District,Yes,No,Yes,Yes,4,3,4,2,5,Promoter,Newsletter,Affordable Housing,37
+R-0418,2025-05-05,25-34,Female,4-7 years,South District,No,No,Yes,No,2,5,3,5,5,Promoter,Social Media,Public Safety,18
+R-0419,2025-05-12,45-54,Male,1-3 years,Central,No,No,No,No,4,5,4,3,5,Promoter,Newsletter,Education; Youth Programs,37
+R-0420,2025-04-28,25-34,Male,1-3 years,West District,No,No,Yes,Yes,5,2,5,3,3,Passive,Social Media,Local Business Support,6
+R-0421,2025-04-09,35-44,Female,1-3 years,North District,Yes,No,No,No,5,5,4,2,4,Promoter,Email,Local Business Support; Healthcare Access,44
+R-0422,2025-04-03,55-64,Male,1-3 years,West District,Yes,Yes,Yes,No,4,2,3,5,5,Promoter,Email,Parks & Recreation,32
+R-0423,2025-05-07,18-24,Female,8-15 years,South District,No,No,Yes,Yes,1,3,3,3,4,Promoter,Social Media,Senior Services,25
+R-0424,2025-04-26,45-54,Female,<1 year,West District,Yes,No,Yes,No,3,2,3,4,5,Promoter,Email,Senior Services; Education; Public Safety,37
+R-0425,2025-04-06,18-24,Female,1-3 years,South District,No,Yes,No,Yes,4,3,4,2,5,Promoter,Text Message,Parks & Recreation; Youth Programs; Senior Services,50
+R-0426,2025-04-08,65+,Male,4-7 years,North District,Yes,No,Yes,Yes,3,2,5,3,4,Promoter,Website,Affordable Housing; Parks & Recreation,21
+R-0427,2025-05-10,35-44,Female,1-3 years,North District,Yes,No,No,No,4,3,3,3,5,Promoter,Newsletter,Public Safety; Parks & Recreation; Senior Services,13
+R-0428,2025-05-11,35-44,Male,1-3 years,South District,Yes,No,Yes,No,5,4,4,4,4,Promoter,Email,Healthcare Access,59
+R-0429,2025-05-18,45-54,Female,4-7 years,Central,Yes,No,No,Yes,3,4,3,3,4,Promoter,Text Message,Education; Parks & Recreation,28
+R-0430,2025-04-30,35-44,Male,4-7 years,Central,Yes,No,Yes,No,3,3,3,2,3,Passive,Newsletter,Public Safety; Youth Programs; Senior Services,50
+R-0431,2025-05-26,45-54,Male,8-15 years,West District,Yes,No,Yes,No,4,5,4,4,5,Promoter,Text Message,Public Transportation,18
+R-0432,2025-05-20,18-24,Female,15+ years,West District,No,No,Yes,Yes,3,2,4,2,4,Promoter,Community Meetings,Environmental Issues; Public Safety,34
+R-0433,2025-03-26,45-54,Prefer not to say,15+ years,North District,Yes,No,No,No,3,4,3,2,4,Promoter,Email,Healthcare Access; Senior Services; Affordable Housing,19
+R-0434,2025-05-15,35-44,Male,4-7 years,South District,Yes,Yes,Yes,No,4,3,3,4,5,Promoter,Social Media,Parks & Recreation; Environmental Issues; Public Transportation,37
+R-0435,2025-03-03,65+,Female,4-7 years,Central,Yes,No,No,Yes,4,4,5,1,3,Passive,Social Media,Education,24
+R-0436,2025-05-15,18-24,Female,4-7 years,Central,Yes,No,Yes,No,4,3,4,4,4,Promoter,Email,Affordable Housing; Local Business Support,18
+R-0437,2025-04-15,35-44,Female,1-3 years,East District,Yes,No,No,No,3,3,4,3,3,Passive,Email,Public Transportation; Public Safety; Environmental Issues,51
+R-0438,2025-03-09,45-54,Male,15+ years,West District,Yes,No,No,No,3,3,3,2,4,Promoter,Website,Public Safety; Parks & Recreation,33
+R-0439,2025-04-10,35-44,Female,<1 year,Central,No,No,Yes,No,4,3,3,3,3,Passive,Social Media,Public Safety; Healthcare Access; Parks & Recreation,0
+R-0440,2025-03-02,18-24,Female,1-3 years,Central,Yes,No,Yes,No,3,3,4,4,4,Promoter,Community Meetings,Public Safety,25
+R-0441,2025-05-02,45-54,Female,8-15 years,South District,Yes,No,No,Yes,5,4,3,2,3,Passive,Email,Senior Services; Public Safety,14
+R-0442,2025-04-04,25-34,Male,4-7 years,West District,No,Yes,No,Yes,4,3,3,3,3,Passive,Text Message,Affordable Housing,10
+R-0443,2025-04-22,25-34,Male,1-3 years,South District,Yes,No,No,Yes,3,2,4,4,3,Passive,Newsletter,Public Safety; Parks & Recreation,19
+R-0444,2025-05-25,55-64,Male,15+ years,East District,No,No,Yes,No,4,3,5,4,3,Passive,Email,Parks & Recreation; Youth Programs; Public Safety,21
+R-0445,2025-03-14,25-34,Female,4-7 years,East District,No,Yes,Yes,Yes,5,3,3,3,3,Passive,Email,Healthcare Access; Youth Programs,29
+R-0446,2025-04-24,35-44,Male,8-15 years,South District,Yes,No,Yes,No,5,3,5,2,5,Promoter,Newsletter,Public Safety; Environmental Issues,16
+R-0447,2025-04-17,55-64,Female,<1 year,North District,Yes,No,Yes,No,4,4,4,2,4,Promoter,Email,Youth Programs,0
+R-0448,2025-04-22,45-54,Female,15+ years,West District,No,Yes,Yes,Yes,4,3,3,2,4,Promoter,Email,Parks & Recreation,20
+R-0449,2025-04-20,35-44,Non-binary,<1 year,West District,Yes,Yes,Yes,Yes,3,3,4,4,2,Detractor,Email,Senior Services; Local Business Support; Public Safety,41
+R-0450,2025-05-14,55-64,Female,4-7 years,Central,No,Yes,Yes,Yes,2,3,4,4,4,Promoter,Email,Affordable Housing,8
+R-0451,2025-03-19,35-44,Male,15+ years,North District,No,No,Yes,No,4,2,4,3,2,Detractor,Newsletter,Education,37
+R-0452,2025-04-27,45-54,Male,15+ years,South District,No,Yes,Yes,No,4,1,4,5,4,Promoter,Newsletter,Education; Environmental Issues; Affordable Housing,35
+R-0453,2025-05-04,55-64,Female,15+ years,East District,Yes,No,Yes,No,4,3,3,3,4,Promoter,Community Meetings,Affordable Housing; Environmental Issues,21
+R-0454,2025-03-11,45-54,Male,15+ years,Central,No,No,No,Yes,4,2,3,3,3,Passive,Social Media,Senior Services,33
+R-0455,2025-05-28,45-54,Female,1-3 years,East District,Yes,No,Yes,No,4,2,5,3,3,Passive,Newsletter,Affordable Housing,17
+R-0456,2025-04-12,35-44,Male,<1 year,North District,Yes,No,No,Yes,3,2,4,5,3,Passive,Community Meetings,Environmental Issues,22
+R-0457,2025-03-04,35-44,Female,4-7 years,East District,Yes,Yes,No,No,4,4,4,1,5,Promoter,Email,Affordable Housing,13
+R-0458,2025-05-18,35-44,Female,<1 year,Central,No,Yes,No,Yes,4,2,4,3,3,Passive,Email,Public Safety,35
+R-0459,2025-04-29,55-64,Male,15+ years,Central,No,No,No,No,4,4,5,4,3,Passive,Newsletter,Local Business Support; Environmental Issues,48
+R-0460,2025-05-12,35-44,Female,<1 year,Central,No,No,Yes,No,4,3,3,3,5,Promoter,Community Meetings,Public Safety; Senior Services; Affordable Housing,18
+R-0461,2025-03-09,35-44,Female,1-3 years,East District,Yes,No,Yes,No,2,2,5,5,4,Promoter,Social Media,Senior Services; Affordable Housing; Environmental Issues,46
+R-0462,2025-03-06,55-64,Female,1-3 years,South District,No,No,Yes,No,3,2,3,4,5,Promoter,Community Meetings,Senior Services,0
+R-0463,2025-05-26,35-44,Female,<1 year,Central,Yes,No,Yes,No,5,4,4,4,2,Detractor,Email,Affordable Housing; Senior Services,15
+R-0464,2025-05-29,25-34,Male,4-7 years,West District,Yes,No,Yes,No,5,4,5,2,2,Detractor,Community Meetings,Education,13
+R-0465,2025-04-12,55-64,Male,<1 year,Central,Yes,Yes,No,Yes,4,4,3,4,5,Promoter,Email,Environmental Issues; Public Safety,54
+R-0466,2025-04-16,35-44,Male,15+ years,South District,Yes,Yes,No,No,4,5,4,3,3,Passive,Website,Youth Programs,19
+R-0467,2025-05-24,55-64,Female,8-15 years,South District,Yes,No,No,No,2,4,4,3,3,Passive,Text Message,Local Business Support; Public Safety; Senior Services,40
+R-0468,2025-03-27,55-64,Male,4-7 years,South District,No,Yes,Yes,No,4,4,4,3,4,Promoter,Social Media,Healthcare Access; Education; Senior Services,0
+R-0469,2025-03-04,35-44,Prefer not to say,15+ years,Central,No,Yes,No,Yes,4,3,4,3,5,Promoter,Website,Senior Services; Public Safety,30
+R-0470,2025-04-08,45-54,Female,8-15 years,Central,No,Yes,No,Yes,2,3,3,4,2,Detractor,Newsletter,Healthcare Access; Public Safety,36
+R-0471,2025-04-26,18-24,Male,1-3 years,South District,Yes,Yes,Yes,No,4,3,3,5,4,Promoter,Community Meetings,Affordable Housing; Healthcare Access; Education,27
+R-0472,2025-05-24,35-44,Female,15+ years,Central,No,No,Yes,No,4,2,4,4,3,Passive,Community Meetings,Local Business Support,0
+R-0473,2025-03-12,55-64,Male,15+ years,South District,No,Yes,Yes,No,4,5,5,3,4,Promoter,Newsletter,Environmental Issues; Youth Programs; Education,31
+R-0474,2025-05-20,45-54,Male,8-15 years,East District,Yes,No,Yes,Yes,3,1,3,1,4,Promoter,Website,Environmental Issues; Education,40
+R-0475,2025-05-13,35-44,Male,4-7 years,East District,Yes,No,No,No,4,4,2,4,3,Passive,Newsletter,Parks & Recreation; Public Transportation; Education,48
+R-0476,2025-04-01,45-54,Male,15+ years,South District,No,No,Yes,No,2,4,5,4,3,Passive,Email,Parks & Recreation; Youth Programs; Public Safety,34
+R-0477,2025-05-18,45-54,Male,15+ years,South District,Yes,Yes,Yes,No,5,3,5,3,1,Detractor,Email,Education; Senior Services; Affordable Housing,3
+R-0478,2025-04-27,45-54,Female,1-3 years,South District,Yes,No,Yes,No,4,2,4,3,5,Promoter,Website,Local Business Support,25
+R-0479,2025-05-23,35-44,Male,<1 year,South District,No,No,No,No,3,3,3,4,2,Detractor,Newsletter,Education,42
+R-0480,2025-03-07,25-34,Female,15+ years,East District,Yes,No,Yes,Yes,5,3,3,2,3,Passive,Community Meetings,Healthcare Access; Education; Public Safety,16
+R-0481,2025-03-17,25-34,Female,8-15 years,North District,Yes,Yes,No,Yes,5,2,4,4,5,Promoter,Social Media,Parks & Recreation; Local Business Support; Youth Programs,36
+R-0482,2025-05-11,25-34,Female,1-3 years,West District,Yes,Yes,Yes,Yes,3,3,3,2,3,Passive,Website,Affordable Housing; Education,21
+R-0483,2025-05-28,35-44,Male,4-7 years,North District,No,Yes,No,No,5,3,5,2,4,Promoter,Email,Education; Youth Programs,29
+R-0484,2025-03-07,65+,Male,1-3 years,East District,Yes,No,No,No,3,3,4,3,3,Passive,Email,Public Safety; Education; Local Business Support,39
+R-0485,2025-04-05,25-34,Male,15+ years,West District,Yes,No,No,No,4,4,4,2,4,Promoter,Social Media,Affordable Housing,17
+R-0486,2025-05-04,35-44,Female,1-3 years,North District,No,No,No,No,5,2,3,3,4,Promoter,Website,Affordable Housing; Public Transportation; Education,71
+R-0487,2025-05-23,35-44,Female,1-3 years,East District,Yes,No,Yes,No,2,4,3,4,3,Passive,Newsletter,Education,30
+R-0488,2025-03-29,45-54,Female,<1 year,East District,No,Yes,Yes,Yes,5,3,3,2,5,Promoter,Community Meetings,Public Safety; Environmental Issues,33
+R-0489,2025-04-17,65+,Male,1-3 years,East District,Yes,No,Yes,Yes,4,4,4,4,3,Passive,Social Media,Environmental Issues,17
+R-0490,2025-03-14,65+,Male,15+ years,Central,No,No,Yes,No,4,3,4,3,2,Detractor,Email,Public Safety; Youth Programs,29
+R-0491,2025-03-13,35-44,Female,1-3 years,West District,No,No,Yes,No,3,4,4,4,3,Passive,Email,Environmental Issues; Public Safety,24
+R-0492,2025-03-13,25-34,Male,4-7 years,North District,No,No,No,Yes,4,2,4,3,4,Promoter,Email,Local Business Support; Public Safety,6
+R-0493,2025-03-08,65+,Male,15+ years,Central,Yes,Yes,Yes,No,3,3,4,3,2,Detractor,Email,Public Safety,5
+R-0494,2025-05-27,35-44,Female,<1 year,East District,Yes,No,Yes,Yes,3,2,5,3,4,Promoter,Social Media,Affordable Housing; Public Safety; Environmental Issues,32
+R-0495,2025-04-22,45-54,Female,1-3 years,West District,No,No,No,No,3,3,4,1,4,Promoter,Social Media,Local Business Support,27
+R-0496,2025-03-20,18-24,Female,15+ years,North District,No,No,No,No,2,4,3,2,5,Promoter,Website,Affordable Housing; Senior Services,0
+R-0497,2025-05-21,55-64,Male,<1 year,East District,Yes,No,No,Yes,5,4,4,2,3,Passive,Website,Healthcare Access,0
+R-0498,2025-04-12,25-34,Male,15+ years,West District,Yes,Yes,Yes,No,2,3,5,5,4,Promoter,Community Meetings,Education; Environmental Issues,23
+R-0499,2025-03-15,35-44,Female,15+ years,West District,Yes,No,Yes,No,3,3,3,4,2,Detractor,Email,Affordable Housing,27
+R-0500,2025-03-15,25-34,Female,1-3 years,Central,No,No,No,No,3,2,4,2,3,Passive,Social Media,Local Business Support,37
+R-0501,2025-04-30,35-44,Female,8-15 years,North District,Yes,No,Yes,No,4,1,3,4,4,Promoter,Email,Senior Services; Parks & Recreation; Public Transportation,9
+R-0502,2025-04-14,55-64,Male,4-7 years,Central,Yes,Yes,No,Yes,4,2,4,3,4,Promoter,Newsletter,Public Safety; Youth Programs,37
+R-0503,2025-05-18,55-64,Male,8-15 years,East District,Yes,Yes,Yes,No,4,3,4,3,3,Passive,Social Media,Environmental Issues; Healthcare Access,23
+R-0504,2025-05-13,35-44,Male,1-3 years,West District,No,No,Yes,No,3,2,3,4,3,Passive,Website,Affordable Housing; Education; Parks & Recreation,20
+R-0505,2025-03-21,55-64,Female,4-7 years,Central,Yes,No,Yes,Yes,3,2,4,4,3,Passive,Social Media,Affordable Housing; Youth Programs,26
+R-0506,2025-03-23,35-44,Female,1-3 years,East District,No,No,No,No,4,4,5,3,3,Passive,Text Message,Senior Services; Environmental Issues,43
+R-0507,2025-04-19,35-44,Male,1-3 years,Central,No,No,Yes,Yes,4,2,5,3,4,Promoter,Social Media,Affordable Housing; Healthcare Access; Youth Programs,36
+R-0508,2025-05-04,35-44,Male,1-3 years,Central,Yes,No,Yes,Yes,4,2,5,3,4,Promoter,Newsletter,Parks & Recreation; Education,41
+R-0509,2025-04-03,25-34,Male,15+ years,Central,No,Yes,Yes,Yes,3,5,5,2,4,Promoter,Social Media,Public Safety; Education,18
+R-0510,2025-04-01,25-34,Female,15+ years,South District,Yes,No,Yes,Yes,2,3,3,3,5,Promoter,Text Message,Environmental Issues; Local Business Support; Public Safety,24
+R-0511,2025-03-24,45-54,Male,4-7 years,East District,Yes,Yes,Yes,No,5,3,3,3,5,Promoter,Email,Environmental Issues; Education,11
+R-0512,2025-03-12,55-64,Female,8-15 years,North District,Yes,No,Yes,Yes,4,4,5,2,2,Detractor,Email,Senior Services,20
+R-0513,2025-05-22,18-24,Non-binary,4-7 years,West District,Yes,Yes,Yes,Yes,4,3,3,2,3,Passive,Email,Parks & Recreation; Affordable Housing; Healthcare Access,22
+R-0514,2025-05-13,45-54,Female,1-3 years,Central,No,Yes,Yes,No,4,5,4,3,3,Passive,Social Media,Affordable Housing; Public Safety; Environmental Issues,21
+R-0515,2025-05-19,55-64,Female,1-3 years,North District,Yes,No,Yes,No,3,2,2,4,3,Passive,Newsletter,Affordable Housing; Youth Programs,39
+R-0516,2025-03-31,35-44,Male,15+ years,West District,Yes,No,Yes,No,3,2,3,3,5,Promoter,Social Media,Affordable Housing; Senior Services; Parks & Recreation,34
+R-0517,2025-03-27,18-24,Female,1-3 years,West District,No,No,Yes,No,3,3,3,2,4,Promoter,Text Message,Affordable Housing; Senior Services,39
+R-0518,2025-04-27,45-54,Male,4-7 years,North District,Yes,No,Yes,No,3,3,3,4,3,Passive,Community Meetings,Senior Services; Healthcare Access,30
+R-0519,2025-04-08,25-34,Male,15+ years,Central,Yes,No,No,Yes,3,5,4,3,4,Promoter,Community Meetings,Local Business Support; Senior Services; Public Transportation,44
+R-0520,2025-05-25,45-54,Female,1-3 years,East District,No,Yes,No,No,2,2,3,4,5,Promoter,Social Media,Local Business Support,30
+R-0521,2025-05-11,35-44,Female,8-15 years,South District,Yes,Yes,Yes,Yes,3,3,3,4,3,Passive,Email,Local Business Support,42
+R-0522,2025-05-05,45-54,Male,<1 year,North District,Yes,No,Yes,No,4,4,4,2,3,Passive,Community Meetings,Youth Programs; Senior Services; Education,36
+R-0523,2025-03-11,25-34,Female,8-15 years,West District,Yes,No,Yes,No,3,4,3,3,4,Promoter,Email,Education; Senior Services,39
+R-0524,2025-03-30,35-44,Non-binary,8-15 years,South District,No,Yes,Yes,Yes,4,4,5,2,4,Promoter,Email,Healthcare Access; Public Safety,27
+R-0525,2025-03-04,35-44,Male,15+ years,East District,Yes,No,Yes,No,2,4,3,2,5,Promoter,Email,Senior Services,9
+R-0526,2025-04-25,45-54,Female,15+ years,North District,No,No,Yes,No,3,5,4,5,4,Promoter,Email,Public Safety; Local Business Support; Affordable Housing,6
+R-0527,2025-04-18,25-34,Female,8-15 years,West District,No,No,Yes,No,3,3,3,4,4,Promoter,Community Meetings,Education,57
+R-0528,2025-05-07,65+,Male,15+ years,South District,Yes,No,Yes,Yes,2,3,3,1,3,Passive,Social Media,Environmental Issues,34
+R-0529,2025-04-29,25-34,Female,1-3 years,Central,No,No,No,No,2,4,3,4,3,Passive,Social Media,Affordable Housing; Public Safety; Local Business Support,35
+R-0530,2025-03-20,25-34,Female,4-7 years,West District,Yes,No,Yes,No,4,3,3,3,4,Promoter,Social Media,Affordable Housing; Public Safety,25
+R-0531,2025-05-20,25-34,Female,1-3 years,West District,Yes,No,No,No,3,3,3,4,1,Detractor,Website,Education; Healthcare Access,21
+R-0532,2025-05-25,18-24,Female,<1 year,South District,No,No,No,Yes,4,3,4,3,4,Promoter,Email,Public Safety; Affordable Housing,71
+R-0533,2025-03-12,35-44,Female,4-7 years,North District,Yes,Yes,Yes,No,3,3,5,3,5,Promoter,Social Media,Parks & Recreation,11
+R-0534,2025-03-21,55-64,Male,8-15 years,Central,Yes,No,No,Yes,4,2,4,3,4,Promoter,Email,Public Safety; Senior Services; Education,27
+R-0535,2025-05-04,45-54,Male,8-15 years,Central,No,Yes,No,No,3,3,4,3,3,Passive,Social Media,Healthcare Access; Environmental Issues; Public Safety,27
+R-0536,2025-03-04,25-34,Male,<1 year,West District,No,No,Yes,No,2,2,3,3,5,Promoter,Social Media,Environmental Issues; Affordable Housing; Public Safety,11
+R-0537,2025-03-11,18-24,Female,15+ years,Central,No,No,Yes,No,4,4,5,3,3,Passive,Text Message,Public Safety; Parks & Recreation; Local Business Support,9
+R-0538,2025-04-17,25-34,Female,1-3 years,West District,Yes,No,Yes,No,3,2,5,3,5,Promoter,Website,Affordable Housing,17
+R-0539,2025-05-04,55-64,Female,1-3 years,West District,Yes,No,Yes,Yes,4,5,4,4,5,Promoter,Social Media,Public Transportation; Healthcare Access,23
+R-0540,2025-04-12,35-44,Prefer not to say,15+ years,East District,Yes,No,Yes,No,3,5,4,2,4,Promoter,Text Message,Public Safety; Parks & Recreation; Environmental Issues,21
+R-0541,2025-04-15,65+,Female,15+ years,South District,Yes,Yes,Yes,Yes,3,4,3,3,5,Promoter,Email,Education; Affordable Housing,40
+R-0542,2025-03-14,45-54,Female,8-15 years,East District,Yes,Yes,No,Yes,4,3,4,3,4,Promoter,Social Media,Education; Local Business Support; Youth Programs,10
+R-0543,2025-04-05,45-54,Male,1-3 years,South District,No,Yes,Yes,Yes,5,3,4,3,4,Promoter,Text Message,Affordable Housing; Parks & Recreation,34
+R-0544,2025-04-13,55-64,Female,4-7 years,East District,Yes,No,Yes,Yes,4,4,4,4,4,Promoter,Email,Environmental Issues; Parks & Recreation,50
+R-0545,2025-03-10,55-64,Female,15+ years,East District,Yes,No,No,No,5,3,3,2,4,Promoter,Website,Affordable Housing,41
+R-0546,2025-03-25,25-34,Male,4-7 years,North District,No,Yes,Yes,No,4,4,3,3,5,Promoter,Social Media,Affordable Housing,11
+R-0547,2025-03-27,25-34,Female,8-15 years,South District,Yes,Yes,Yes,Yes,4,3,4,2,2,Detractor,Social Media,Public Transportation; Affordable Housing; Youth Programs,0
+R-0548,2025-05-13,35-44,Male,8-15 years,South District,No,No,No,No,4,4,4,4,3,Passive,Website,Local Business Support,41
+R-0549,2025-03-23,35-44,Female,4-7 years,West District,No,No,Yes,No,4,2,2,3,4,Promoter,Website,Education,35
+R-0550,2025-04-14,25-34,Female,15+ years,Central,No,No,Yes,No,4,3,4,3,3,Passive,Email,Education,19
+R-0551,2025-05-21,35-44,Female,4-7 years,West District,Yes,No,Yes,No,4,2,5,3,3,Passive,Social Media,Environmental Issues; Public Transportation; Healthcare Access,47
+R-0552,2025-04-17,45-54,Male,8-15 years,West District,No,No,No,No,5,3,3,1,3,Passive,Newsletter,Parks & Recreation; Senior Services,22
+R-0553,2025-05-22,18-24,Female,8-15 years,West District,Yes,No,Yes,Yes,4,4,4,4,4,Promoter,Social Media,Local Business Support,30
+R-0554,2025-03-13,18-24,Male,1-3 years,South District,Yes,No,Yes,No,3,3,2,2,4,Promoter,Website,Local Business Support,12
+R-0555,2025-03-10,25-34,Male,4-7 years,South District,No,No,Yes,Yes,3,3,5,3,5,Promoter,Email,Youth Programs,33
+R-0556,2025-05-25,25-34,Male,8-15 years,Central,Yes,Yes,Yes,Yes,4,4,3,3,4,Promoter,Website,Education; Local Business Support; Youth Programs,22
+R-0557,2025-05-12,65+,Female,4-7 years,Central,Yes,Yes,No,No,4,3,3,4,3,Passive,Community Meetings,Affordable Housing,20
+R-0558,2025-03-23,18-24,Female,<1 year,North District,No,No,No,Yes,3,4,3,4,4,Promoter,Community Meetings,Parks & Recreation,44
+R-0559,2025-04-24,25-34,Female,15+ years,North District,Yes,No,No,Yes,2,1,5,5,4,Promoter,Newsletter,Education; Youth Programs; Parks & Recreation,31
+R-0560,2025-04-22,25-34,Non-binary,15+ years,Central,Yes,Yes,Yes,No,4,4,3,3,5,Promoter,Email,Youth Programs,6
+R-0561,2025-03-23,35-44,Male,<1 year,Central,No,No,Yes,Yes,2,4,3,3,1,Detractor,Social Media,Environmental Issues; Healthcare Access; Affordable Housing,38
+R-0562,2025-05-09,18-24,Female,15+ years,West District,Yes,Yes,Yes,Yes,4,2,4,3,4,Promoter,Email,Affordable Housing; Education; Environmental Issues,41
+R-0563,2025-05-20,35-44,Male,4-7 years,Central,Yes,No,Yes,Yes,4,2,4,4,2,Detractor,Text Message,Environmental Issues; Healthcare Access; Public Transportation,16
+R-0564,2025-04-16,25-34,Male,1-3 years,East District,No,No,Yes,Yes,5,4,5,5,4,Promoter,Social Media,Senior Services; Public Safety; Youth Programs,22
+R-0565,2025-05-02,25-34,Non-binary,15+ years,Central,Yes,Yes,Yes,No,5,2,3,3,4,Promoter,Email,Youth Programs,29
+R-0566,2025-03-29,55-64,Male,4-7 years,South District,Yes,Yes,Yes,Yes,4,3,2,3,4,Promoter,Text Message,Parks & Recreation; Public Transportation,24
+R-0567,2025-05-19,25-34,Male,8-15 years,East District,No,Yes,Yes,Yes,3,4,3,3,4,Promoter,Social Media,Public Safety; Parks & Recreation,30
+R-0568,2025-04-27,45-54,Male,15+ years,West District,Yes,Yes,No,No,3,3,4,3,4,Promoter,Website,Parks & Recreation; Public Transportation; Education,38
+R-0569,2025-03-24,35-44,Female,4-7 years,North District,No,No,Yes,Yes,3,4,4,3,3,Passive,Social Media,Affordable Housing; Youth Programs; Public Safety,21
+R-0570,2025-05-04,35-44,Female,<1 year,West District,No,Yes,No,Yes,4,2,5,2,4,Promoter,Newsletter,Parks & Recreation; Environmental Issues,59
+R-0571,2025-03-30,55-64,Male,15+ years,South District,No,Yes,Yes,No,2,4,2,1,5,Promoter,Newsletter,Education; Environmental Issues; Parks & Recreation,17
+R-0572,2025-03-13,25-34,Female,8-15 years,West District,Yes,No,Yes,Yes,4,4,3,3,3,Passive,Social Media,Environmental Issues; Local Business Support,20
+R-0573,2025-04-07,65+,Female,15+ years,Central,Yes,No,No,Yes,4,4,4,4,4,Promoter,Website,Youth Programs,58
+R-0574,2025-03-23,65+,Prefer not to say,1-3 years,East District,No,No,Yes,Yes,4,1,5,3,2,Detractor,Text Message,Parks & Recreation; Local Business Support,64
+R-0575,2025-03-11,45-54,Male,8-15 years,Central,No,No,Yes,Yes,3,4,4,1,5,Promoter,Text Message,Local Business Support; Environmental Issues; Affordable Housing,29
+R-0576,2025-03-17,18-24,Male,15+ years,West District,Yes,No,Yes,Yes,4,3,3,3,3,Passive,Community Meetings,Parks & Recreation; Environmental Issues,25
+R-0577,2025-04-22,45-54,Male,4-7 years,West District,Yes,Yes,Yes,Yes,3,2,3,1,3,Passive,Email,Education; Affordable Housing; Public Safety,12
+R-0578,2025-03-03,45-54,Female,4-7 years,North District,Yes,No,Yes,Yes,3,5,5,5,3,Passive,Email,Parks & Recreation; Public Safety; Public Transportation,45
+R-0579,2025-03-19,55-64,Prefer not to say,1-3 years,North District,Yes,No,Yes,Yes,2,2,5,3,3,Passive,Email,Healthcare Access,31
+R-0580,2025-04-25,25-34,Male,<1 year,West District,Yes,No,Yes,No,4,5,5,2,3,Passive,Community Meetings,Youth Programs; Parks & Recreation; Local Business Support,15
+R-0581,2025-03-22,65+,Female,1-3 years,Central,Yes,No,Yes,Yes,5,3,4,4,5,Promoter,Website,Healthcare Access,34
+R-0582,2025-05-29,65+,Female,1-3 years,West District,No,Yes,Yes,Yes,4,5,5,2,4,Promoter,Community Meetings,Youth Programs; Public Safety; Public Transportation,49
+R-0583,2025-04-03,18-24,Female,<1 year,Central,Yes,Yes,Yes,Yes,4,3,3,4,5,Promoter,Social Media,Environmental Issues; Education; Local Business Support,38
+R-0584,2025-03-25,25-34,Male,8-15 years,North District,Yes,No,No,Yes,3,2,3,3,5,Promoter,Email,Affordable Housing,61
+R-0585,2025-04-05,18-24,Female,4-7 years,Central,Yes,No,Yes,Yes,5,3,3,2,3,Passive,Social Media,Senior Services,45
+R-0586,2025-05-24,55-64,Female,4-7 years,Central,Yes,No,Yes,No,3,4,3,4,4,Promoter,Email,Youth Programs; Affordable Housing; Public Safety,35
+R-0587,2025-03-24,65+,Male,1-3 years,West District,Yes,No,Yes,No,4,4,3,2,5,Promoter,Social Media,Youth Programs; Public Transportation; Affordable Housing,28
+R-0588,2025-04-04,65+,Male,4-7 years,East District,No,No,Yes,No,4,4,3,4,5,Promoter,Social Media,Senior Services; Public Transportation,36
+R-0589,2025-04-13,45-54,Male,8-15 years,West District,Yes,No,No,No,3,2,4,3,2,Detractor,Website,Parks & Recreation; Environmental Issues,46
+R-0590,2025-05-22,45-54,Male,4-7 years,South District,Yes,No,No,No,5,4,3,2,2,Detractor,Social Media,Public Safety; Youth Programs; Parks & Recreation,41
+R-0591,2025-05-29,45-54,Female,8-15 years,West District,No,Yes,Yes,No,4,4,4,1,4,Promoter,Text Message,Local Business Support; Education,44
+R-0592,2025-03-09,45-54,Female,4-7 years,West District,No,No,No,No,4,3,4,5,3,Passive,Email,Environmental Issues; Education; Affordable Housing,31
+R-0593,2025-03-05,65+,Female,4-7 years,East District,No,No,Yes,No,4,2,4,5,2,Detractor,Social Media,Healthcare Access,39
+R-0594,2025-03-29,45-54,Female,15+ years,South District,No,No,No,Yes,4,2,5,2,4,Promoter,Newsletter,Youth Programs,46
+R-0595,2025-05-16,25-34,Female,1-3 years,North District,Yes,Yes,Yes,No,3,4,4,5,3,Passive,Social Media,Senior Services; Education; Affordable Housing,26
+R-0596,2025-05-16,35-44,Male,4-7 years,North District,Yes,No,Yes,No,4,4,4,3,1,Detractor,Email,Environmental Issues; Senior Services,9
+R-0597,2025-04-07,18-24,Male,8-15 years,Central,Yes,Yes,Yes,No,3,2,4,3,4,Promoter,Social Media,Senior Services; Education,54
+R-0598,2025-05-21,45-54,Male,<1 year,North District,No,No,Yes,No,4,2,4,3,4,Promoter,Community Meetings,Affordable Housing,37
+R-0599,2025-04-19,45-54,Female,15+ years,North District,No,No,Yes,Yes,3,4,4,3,4,Promoter,Website,Local Business Support; Environmental Issues; Parks & Recreation,21
+R-0600,2025-05-12,35-44,Female,4-7 years,South District,Yes,No,No,No,2,2,3,5,5,Promoter,Email,Youth Programs,32
+R-0601,2025-05-05,55-64,Male,1-3 years,East District,No,Yes,Yes,Yes,3,3,5,3,4,Promoter,Email,Youth Programs; Public Transportation,24
+R-0602,2025-05-01,55-64,Female,8-15 years,East District,No,Yes,Yes,Yes,3,2,5,1,3,Passive,Newsletter,Senior Services,2
+R-0603,2025-05-07,25-34,Male,15+ years,Central,No,No,Yes,No,4,1,5,5,3,Passive,Community Meetings,Public Transportation; Environmental Issues,25
+R-0604,2025-03-28,18-24,Female,8-15 years,Central,Yes,No,Yes,No,5,3,3,4,2,Detractor,Social Media,Affordable Housing; Youth Programs,7
+R-0605,2025-05-24,18-24,Male,15+ years,Central,Yes,Yes,No,Yes,2,3,2,2,3,Passive,Social Media,Affordable Housing; Public Transportation; Youth Programs,31
+R-0606,2025-05-28,25-34,Female,<1 year,Central,Yes,No,No,No,4,5,3,3,5,Promoter,Social Media,Parks & Recreation; Public Safety; Local Business Support,26
+R-0607,2025-05-07,25-34,Female,4-7 years,East District,No,Yes,Yes,Yes,2,5,4,2,4,Promoter,Newsletter,Affordable Housing; Healthcare Access,45
+R-0608,2025-04-21,35-44,Male,8-15 years,North District,No,No,Yes,Yes,3,3,5,3,5,Promoter,Text Message,Affordable Housing; Public Transportation; Environmental Issues,26
+R-0609,2025-03-03,65+,Male,15+ years,Central,No,Yes,Yes,Yes,3,4,4,4,3,Passive,Social Media,Local Business Support; Environmental Issues,34
+R-0610,2025-05-13,25-34,Male,8-15 years,South District,No,No,Yes,No,2,4,4,3,2,Detractor,Website,Healthcare Access,24
+R-0611,2025-04-21,65+,Male,8-15 years,West District,No,No,Yes,Yes,2,3,5,2,4,Promoter,Social Media,Education; Environmental Issues; Public Transportation,22
+R-0612,2025-04-05,45-54,Female,4-7 years,South District,Yes,No,Yes,No,4,2,3,2,5,Promoter,Social Media,Parks & Recreation; Public Safety; Youth Programs,7
+R-0613,2025-05-25,55-64,Female,4-7 years,Central,No,Yes,No,Yes,4,5,5,4,2,Detractor,Email,Affordable Housing; Environmental Issues; Education,43
+R-0614,2025-05-24,35-44,Male,4-7 years,North District,Yes,Yes,Yes,Yes,3,3,5,3,2,Detractor,Email,Public Transportation; Public Safety,31
+R-0615,2025-04-24,18-24,Non-binary,15+ years,East District,No,Yes,Yes,Yes,3,3,3,5,4,Promoter,Email,Youth Programs; Public Safety,19
+R-0616,2025-04-26,55-64,Female,15+ years,North District,Yes,Yes,Yes,Yes,5,3,4,2,4,Promoter,Email,Youth Programs; Parks & Recreation,31
+R-0617,2025-03-20,25-34,Male,8-15 years,Central,No,Yes,Yes,No,3,3,3,4,2,Detractor,Social Media,Affordable Housing; Youth Programs; Parks & Recreation,22
+R-0618,2025-05-04,25-34,Female,15+ years,West District,No,Yes,No,No,3,3,3,3,3,Passive,Social Media,Environmental Issues; Youth Programs; Public Transportation,17
+R-0619,2025-05-27,55-64,Female,<1 year,West District,Yes,No,Yes,No,5,4,2,2,3,Passive,Text Message,Healthcare Access; Public Safety; Education,32
+R-0620,2025-03-13,45-54,Male,8-15 years,South District,No,No,No,Yes,4,4,2,4,2,Detractor,Social Media,Public Transportation,46
+R-0621,2025-03-20,25-34,Male,4-7 years,North District,No,No,Yes,No,3,3,4,3,2,Detractor,Newsletter,Local Business Support; Affordable Housing; Senior Services,24
+R-0622,2025-04-07,25-34,Prefer not to say,8-15 years,Central,Yes,No,Yes,Yes,5,2,3,2,4,Promoter,Email,Local Business Support; Public Safety; Parks & Recreation,7
+R-0623,2025-03-23,65+,Male,1-3 years,West District,No,No,No,Yes,4,3,4,3,3,Passive,Social Media,Local Business Support; Education,19
+R-0624,2025-03-09,25-34,Female,4-7 years,West District,Yes,No,Yes,No,4,2,3,4,3,Passive,Email,Youth Programs; Local Business Support,55
+R-0625,2025-04-28,45-54,Male,15+ years,Central,No,No,No,Yes,4,3,3,2,1,Detractor,Text Message,Public Transportation,16
+R-0626,2025-04-01,18-24,Female,<1 year,East District,No,No,Yes,Yes,3,4,4,5,5,Promoter,Social Media,Public Transportation,46
+R-0627,2025-03-01,55-64,Female,1-3 years,North District,No,Yes,Yes,No,4,5,2,4,3,Passive,Community Meetings,Parks & Recreation; Environmental Issues,24
+R-0628,2025-04-21,18-24,Female,4-7 years,West District,Yes,No,No,Yes,4,4,2,3,3,Passive,Community Meetings,Youth Programs; Public Transportation; Affordable Housing,39
+R-0629,2025-04-29,35-44,Female,15+ years,South District,Yes,Yes,No,No,3,2,4,4,2,Detractor,Social Media,Affordable Housing,26
+R-0630,2025-03-27,18-24,Female,1-3 years,East District,No,No,No,Yes,3,4,4,5,4,Promoter,Email,Parks & Recreation; Environmental Issues,4
+R-0631,2025-03-27,35-44,Female,15+ years,East District,Yes,Yes,Yes,Yes,4,1,3,4,2,Detractor,Text Message,Public Safety,22
+R-0632,2025-03-01,55-64,Female,1-3 years,East District,Yes,No,Yes,No,3,3,4,3,4,Promoter,Social Media,Senior Services; Local Business Support,60
+R-0633,2025-04-15,18-24,Female,1-3 years,Central,Yes,Yes,Yes,Yes,4,5,4,5,3,Passive,Email,Parks & Recreation; Affordable Housing; Youth Programs,26
+R-0634,2025-04-08,25-34,Female,4-7 years,Central,Yes,No,No,Yes,4,4,5,5,4,Promoter,Email,Affordable Housing; Parks & Recreation,36
+R-0635,2025-05-24,55-64,Male,8-15 years,East District,Yes,Yes,Yes,Yes,4,2,3,2,2,Detractor,Social Media,Parks & Recreation; Affordable Housing,23
+R-0636,2025-05-08,45-54,Male,15+ years,Central,No,No,No,Yes,2,2,4,3,3,Passive,Community Meetings,Local Business Support; Public Transportation,26
+R-0637,2025-05-05,25-34,Female,15+ years,Central,No,No,No,Yes,4,4,5,3,3,Passive,Email,Affordable Housing; Environmental Issues,33
+R-0638,2025-04-04,45-54,Male,1-3 years,West District,Yes,Yes,Yes,Yes,4,3,4,3,5,Promoter,Email,Parks & Recreation; Affordable Housing; Healthcare Access,35
+R-0639,2025-05-03,35-44,Male,8-15 years,East District,No,No,Yes,No,4,3,5,2,2,Detractor,Text Message,Affordable Housing; Parks & Recreation,61
+R-0640,2025-05-09,55-64,Female,8-15 years,Central,No,Yes,Yes,No,5,4,1,4,4,Promoter,Newsletter,Senior Services; Public Safety; Local Business Support,28
+R-0641,2025-05-09,25-34,Male,4-7 years,East District,No,Yes,No,No,4,3,5,3,3,Passive,Email,Local Business Support,25
+R-0642,2025-04-04,55-64,Female,8-15 years,North District,No,Yes,Yes,Yes,4,1,4,3,4,Promoter,Text Message,Public Safety; Affordable Housing; Senior Services,18
+R-0643,2025-05-25,45-54,Male,15+ years,South District,Yes,Yes,Yes,No,5,4,2,5,4,Promoter,Email,Youth Programs; Affordable Housing; Education,8
+R-0644,2025-04-19,55-64,Male,4-7 years,West District,No,No,No,No,3,3,4,3,4,Promoter,Text Message,Public Safety; Affordable Housing,4
+R-0645,2025-04-21,35-44,Female,15+ years,South District,Yes,Yes,Yes,No,5,2,5,3,4,Promoter,Text Message,Senior Services,38
+R-0646,2025-03-28,45-54,Non-binary,1-3 years,East District,Yes,Yes,No,Yes,5,2,5,3,4,Promoter,Email,Local Business Support,0
+R-0647,2025-05-07,45-54,Male,1-3 years,East District,Yes,Yes,Yes,Yes,4,3,5,3,3,Passive,Website,Public Safety; Affordable Housing; Youth Programs,49
+R-0648,2025-03-08,35-44,Male,8-15 years,North District,No,No,Yes,Yes,5,2,4,3,3,Passive,Website,Healthcare Access,41
+R-0649,2025-04-14,18-24,Male,1-3 years,North District,No,No,Yes,Yes,4,4,3,4,2,Detractor,Email,Education,24
+R-0650,2025-05-10,65+,Male,4-7 years,North District,Yes,No,No,No,3,3,3,3,3,Passive,Newsletter,Education; Public Safety; Local Business Support,11
